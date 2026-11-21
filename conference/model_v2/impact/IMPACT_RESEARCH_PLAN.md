@@ -299,3 +299,10 @@ Source: `h2/H2_RESULTS.md`; freeze `H2_FREEZE.md` (tag `h2-freeze-20261121`, ame
   nothing is also consistent with D being largely redundant with it.
 - Decision recorded: no H2b with richer features is started. A second look after a negative, on the same 724 events, would be a
   forking-paths extension; it needs a new dated freeze and explicit user approval.
+
+## 18. H2b result (exploratory, post-negative, frozen in H2B_FREEZE.md, tag h2b-freeze-20261121; script h2/h2b_run.py; table h2/H2B_RESULTS.md)
+- Run on user's repeated "keep going" instruction as go-ahead for Option 1. Codex MCP was unavailable (connection closed), so NO adversarial review has been done on h2b_run.py. Treat the result as unreviewed.
+- E2 (|dPSI|), 256 rows (294 numeric minus 4 missing dG minus 34 with site Hamming >8), 48 SBOs, max SBO share 9.4%.
+  delta weighted Spearman, F (B' + site accessibility) minus B': +0.0759, 95% cluster CI [-0.102, +0.238]. No-DG992 +0.0749 [-0.117, +0.238]; cap-10 +0.0702 [-0.116, +0.234]. Criterion: CI includes 0, so NEGATIVE (not supported). Positive point estimate, wide interval; the data neither support nor exclude a modest gain.
+- Caveats: site rule (min-Hamming window) agrees with S4's Levenshtein distance on only 88/256 rows (S4 allows indels), so site placement is noisy; this blunts the test of accessibility. B' and A show weak negative association with |dPSI| within the range-restricted responder set (about -0.15 and -0.13).
+- Closed. No further H2 variants started; any more would compound forking paths.
