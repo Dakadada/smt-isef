@@ -301,8 +301,13 @@ Source: `h2/H2_RESULTS.md`; freeze `H2_FREEZE.md` (tag `h2-freeze-20261121`, ame
   forking-paths extension; it needs a new dated freeze and explicit user approval.
 
 ## 18. H2b result (exploratory, post-negative, frozen in H2B_FREEZE.md, tag h2b-freeze-20261121; script h2/h2b_run.py; table h2/H2B_RESULTS.md)
-- Run on user's repeated "keep going" instruction as go-ahead for Option 1. Codex MCP was unavailable (connection closed), so NO adversarial review has been done on h2b_run.py. Treat the result as unreviewed.
+- Run on user's repeated "keep going" instruction as go-ahead for Option 1. Codex MCP was unavailable (connection closed), so NO adversarial review has been done on h2b_run.py. (Update: reviewed, see Amendment A3 below; the numbers in this bullet block are v1, SUPERSEDED.)
 - E2 (|dPSI|), 256 rows (294 numeric minus 4 missing dG minus 34 with site Hamming >8), 48 SBOs, max SBO share 9.4%.
   delta weighted Spearman, F (B' + site accessibility) minus B': +0.0759, 95% cluster CI [-0.102, +0.238]. No-DG992 +0.0749 [-0.117, +0.238]; cap-10 +0.0702 [-0.116, +0.234]. Criterion: CI includes 0, so NEGATIVE (not supported). Positive point estimate, wide interval; the data neither support nor exclude a modest gain.
 - Caveats: site rule (min-Hamming window) agrees with S4's Levenshtein distance on only 88/256 rows (S4 allows indels), so site placement is noisy; this blunts the test of accessibility. B' and A show weak negative association with |dPSI| within the range-restricted responder set (about -0.15 and -0.13).
 - Closed. No further H2 variants started; any more would compound forking paths.
+
+### 18a. Amendment A3 (post-hoc, after v1 result seen): adversarial review of h2b_run.py (Codex rescue route, DO-NOT-ADVANCE) and fixes
+- Findings fixed: (1) bootstrap applied SBO multiplicity to weights but not to ranks; now resamples expanded rows (copies of each drawn SBO, weight 1/n_events, ranks recomputed). (2) no-DG992 and cap-10 sensitivities reused full-data OOF predictions; now refit within the subset. (3) frozen verdict now computed and printed. (4) 430 background rows now counted as abstentions. (5) N-to-A replacement before folding: counted; zero windows contained N (diagnostic key absent), so no effect on this run.
+- v2 numbers: primary +0.0759 [-0.1032, +0.2419]; no-DG992 +0.0875 [-0.1154, +0.2476]; cap-10 +0.0632 [-0.1243, +0.2417]; 48/47/48 SBOs. Verdict NEGATIVE, unchanged. v1 script preserved only outside the repo (scratchpad), so v1-to-v2 diff beyond the listed fixes is not repo-verifiable.
+- Not verified by the review: chromosome-end clipping inside fetch0 (fetch returned no failures: fetch_fail count 0) and the ordinal join row order (join asserts equal key sets).

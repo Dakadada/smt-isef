@@ -29,7 +29,7 @@ rows=[]; abst=Counter(); diag=Counter()
 for key in fi:
     f,e=fi[key],ei[key]
     body=e["exon_body_edit_distance"].strip()
-    if body=="background": continue
+    if body=="background": abst["background_no_site"]+=1; continue
     if f["rnaplex_dG"] in ("","NA") or f["rnacofold_dG"] in ("","NA"): abst["missing_dG"]+=1; continue
     chrom,s,t,strand=f["chrom"],int(f["start"]),int(f["end"]),f["strand"]
     L=100
@@ -50,6 +50,7 @@ for key in fi:
         if h<best[0]: best=(h,i)
     if best[0]>8: abst["hamming_gt8"]+=1; continue
     diag["hamming_eq_S4" if best[0]==int(body) else "hamming_ne_S4"]+=1
+    if "N" in full: diag["fold_window_has_N"]+=1
     up=RNA.pfl_fold_up(full.replace("N","A"),1,80,40)
     # up[i][1] = prob nt i (1-based) unpaired
     a=np.array([up[pre+best[1]+j+1][1] for j in range(n)])
@@ -63,13 +64,14 @@ print("SBOs",len(set(g)),"max share",max(Counter(g).values())/len(g))
 def ridge(xtr,ytr,xte,alpha=1.0):
     mu,sd=xtr.mean(0),xtr.std(0); sd[sd==0]=1; a=(xtr-mu)/sd; b=(xte-mu)/sd; m=ytr.mean()
     w=np.linalg.solve(a.T@a+alpha*np.eye(a.shape[1]),a.T@(ytr-m)); return m+b@w
-def oof(x):
-    u=np.array(sorted(set(g)),object); out=np.zeros((len(y),20))
+def oof(x,mask=None):
+    mask=np.ones(len(y),bool) if mask is None else mask
+    u=np.array(sorted(set(g[mask])),object); out=np.full((len(y),20),np.nan)
     for c,seed in enumerate(range(1,21)):
         sh=u.copy(); np.random.default_rng(seed).shuffle(sh)
         for held in np.array_split(sh,10):
-            te=np.isin(g,held); out[te,c]=ridge(x[~te],y[~te],x[te])
-    return out.mean(1)
+            te=mask&np.isin(g,held); tr=mask&~te; out[te,c]=ridge(x[tr],y[tr],x[te])
+    return np.nanmean(out,1)
 def wsp(yv,p,w):
     ry,rp=rankdata(yv),rankdata(p); w=w/w.sum()
     my,mp=(w*ry).sum(),(w*rp).sum()
@@ -82,20 +84,20 @@ def delta(mask,pb,pf,mult=None):
     gg=g[mask]; w=sw(gg,mult); return wsp(y[mask],pf[mask],w)-wsp(y[mask],pb[mask],w)
 allm=np.ones(len(y),bool)
 d=delta(allm,pB,pF)
-def boot(mask,n=2000,seed=1):
-    gg=g[mask]; u=np.array(sorted(set(gg)),object); rng=np.random.default_rng(seed); v=[]
-    idxs=np.where(mask)[0]
+def boot(mask,pb,pf,n=2000,seed=1):
+    idx=np.where(mask)[0]; gg=g[idx]; u=np.array(sorted(set(gg)),object)
+    rows_of={k:idx[gg==k] for k in u}; rng=np.random.default_rng(seed); v=[]
     for _ in range(n):
-        s=Counter(rng.choice(u,len(u),replace=True))
-        # weight = multiplicity/count, rows with multiplicity 0 get weight 0
-        w=np.array([s.get(k,0)/Counter(gg)[k] for k in gg],float)
-        if w.sum()==0: continue
-        sel=w>0
-        v.append(wsp(y[mask][sel],pF[mask][sel],w[sel])-wsp(y[mask][sel],pB[mask][sel],w[sel]))
+        pick=rng.choice(u,len(u),replace=True)
+        ii=np.concatenate([rows_of[k] for k in pick])
+        w=np.concatenate([np.full(len(rows_of[k]),1.0/len(rows_of[k])) for k in pick])
+        v.append(wsp(y[ii],pf[ii],w)-wsp(y[ii],pb[ii],w))
     return np.nanpercentile(v,[2.5,97.5])
 out=[]
+res={}
 def rep(name,mask):
-    pt=delta(mask,pB,pF); ci=boot(mask)
+    pb=pB if mask.all() else oof(XB,mask); pf=pF if mask.all() else oof(XF,mask)
+    pt=delta(mask,pb,pf); ci=boot(mask,pb,pf); res[name]=(pt,ci,len(set(g[mask])))
     out.append(f"| {name} | {mask.sum()} | {len(set(g[mask]))} | {pt:+.4f} | [{ci[0]:+.4f}, {ci[1]:+.4f}] |")
 rep("primary",allm)
 rep("no-DG992",g!="DG992")
@@ -108,10 +110,14 @@ for k in sorted(set(g)):
     m=g!=k; loo.append((delta(m,pB,pF),k))
 loo.sort(key=lambda t:abs(t[0]-d),reverse=True)
 w=sw(g)
-txt=["# H2b results (exploratory, post-negative; frozen H2B_FREEZE.md)","",
+pri,nod=res["primary"],res["no-DG992"]
+if min(pri[2],nod[2])<40: VERDICT="Verdict (frozen criteria): ABANDON (<40 SBOs)."
+elif pri[1][0]>0 and nod[1][0]>0: VERDICT="Verdict (frozen criteria): POSITIVE (exploratory)."
+else: VERDICT="Verdict (frozen criteria): NEGATIVE (primary or no-DG992 CI lower bound <= 0)."
+txt=["# H2b results (v2, after post-hoc Amendment A3; v1 superseded) (exploratory, post-negative; frozen H2B_FREEZE.md)","",
  f"rows {len(rows)}; abstained {dict(abst)}; Hamming vs S4 diagnostic {dict(diag)}; SBOs {len(set(g))}; strand flips {sum(r['flip']=='True' or r['flip']=='1' for r in rows)}",
  "","| analysis | n | SBOs | delta rho (F - B') | 95% CI |","|---|---|---|---|---|",*out,"",
  f"Descriptive weighted Spearman with |dPSI|: A (edit distance) {wsp(y,pA,w):+.4f}; B' {wsp(y,pB,w):+.4f}; F {wsp(y,pF,w):+.4f}. Unweighted: B' {np.corrcoef(rankdata(y),rankdata(pB))[0,1]:+.4f}, F {np.corrcoef(rankdata(y),rankdata(pF))[0,1]:+.4f}.",
  f"Leave-one-SBO-out: max |change in delta| {max(abs(a-d) for a,_ in loo):.4f} (SBO {loo[0][1]}).",
- "","Within-responder, range-restricted |dPSI|; rho attenuated. Not specificity or risk."]
+ "",VERDICT,"","Within-responder, range-restricted |dPSI|; rho attenuated. Not specificity or risk."]
 (HERE/"H2B_RESULTS.md").write_text("\n".join(txt)+"\n"); print("\n".join(txt))
