@@ -67,3 +67,12 @@ limits further exposure while permission is resolved.
 - Delete original files or rewrite history.
 - Describe permission as granted.
 - Use any lab file as a prospective validation set.
+
+## FINDING 2026-11-21 (read-only checks; nothing changed): lab files appear to be already public
+- `gh repo view Dakadada/smt-isef`: visibility PUBLIC.
+- Remote-tracking refs `origin/feng-arm` and `origin/model-v2-explore` contain commit 35a0df8, which added the Singh-lab gel/quantified-data paths
+  (as of the last fetch; not re-fetched). Local untracking commit ec6cb9e is unpushed, so those blobs remain in public history.
+- Consequences: untracking alone does not remove them; the public repo is presumably still serving them from those branches and history. Forks/clones/caches may exist.
+- Not done (stop gate, needs explicit user authorisation): any push, force-push, branch deletion, history rewrite, GitHub purge request.
+- Time-sensitive options for the user (least to most disruptive): (a) make the repo private now (reversible, one setting, stops further public access);
+  (b) after lab consultation, history rewrite per the review-only procedure above plus GitHub support cache purge; (c) lab decides the data is acceptable to remain.
