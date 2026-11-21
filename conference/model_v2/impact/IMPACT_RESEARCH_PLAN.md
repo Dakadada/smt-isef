@@ -275,3 +275,16 @@ were read first (section 12). Consequences and constraints:
    user approval. No history rewrite or force-push.
 4. 3UP8: BLOCKED, excluded; see `3UP8_AND_PLACEMENT_VERIFICATION.md`. F18, F14, F10 continue where inputs are verified.
 Sections 13 items on these topics are superseded by this section.
+
+## 16. H2 result (2026-11-21; exploratory, retrospective, conditional on responders; numbers POST-HOC after bug correction A2)
+
+Source: `h2/H2_RESULTS.md`; freeze `H2_FREEZE.md` (tag `h2-freeze-20261121`, amendments A1 pre-run and A2 post-hoc). v1 preserved as `h2/H2_RESULTS_v1_UNWEIGHTED_SUPERSEDED.md`.
+- Data: 724 S4 responders, 63 ASOs; 717 complete-case rows. Label: exon-body complementarity-screen miss ("background", 430/724 = 59.6%).
+- Primary (equal-ASO weights): B' (S4 RNA-plex and RNA-cofold dG) AUROC 0.819; E (B' plus six exon-level context features) 0.820;
+  delta +0.0007, ASO-cluster bootstrap 95% CI [-0.012, +0.013]. No-DG992 delta +0.009 [-0.007, +0.026]; cap-10 delta -0.002 [-0.016, +0.014]; padded label -0.007.
+  Frozen criteria verdict: NEGATIVE (primary CI includes 0). No demonstrated added value of the exon-level context features over the energy baseline for explaining which responders a complementarity screen misses.
+- Magnitude (|dPSI| 0.5 to 0.93, range-restricted): no association for any model (Spearman rho about -0.01 to -0.02).
+- Evidence-status instability flag: raw flagged-vs-rest error difference 0.160 [0.081, 0.237], but within bins of distance of the prediction from 0.5 it falls to 0.039 [-0.025, 0.111]: the raw effect is consistent with a mechanical artifact. Verdict: negative or too sparse. Missing-feature and strand-flip flags too sparse; OOD not defined.
+- What this does and does not show: it does not show context is useless. Only a narrow, cheap exon-level feature set was tested (MaxEntScan unavailable and dropped; no Pangolin sensitivity; no site-level accessibility, which is undefined for "background" rows). B' is a proximal complementarity-pipeline baseline. Responder-only, one study, 63 ASOs with one carrying 22% of events.
+- Disclosed process issues: v1 had an unapplied weighting bug and a mismatched CI, found by adversarial review and corrected under A2; folds are shuffled-group array_split (balances group counts, not sample counts); 91 exon intervals recur across ASOs; leave-one-ASO-out reuses primary OOF predictions; the evaluation worker model differed from the one requested (sol unavailable at one dispatch).
+- Re-review of A2 (Codex terra, read-only): all A2 code items PASS (weights, cluster bootstrap, E2 n=294, within-bin control, constants). One FAIL, unverifiable: the pre-A2 `h2_eval.py` was never saved or committed, so "nothing else changed" cannot be proven by diff. The run-log statements in `H2_RESULTS.md` ("self-check passed", "no rerun", "no result-driven change") come from the worker and are UNVERIFIED by execution evidence. The identical v1/v2 CI is expected (same estimand, resampling and seed in v1's bootstrap). The post-A2 script is committed with this note, with its hash recorded in the commit.

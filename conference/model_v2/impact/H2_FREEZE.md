@@ -59,3 +59,18 @@ flagged. Unmapped is zero. Rows with a missing feature are abstained from that m
 - Flag finding is positive only if its difference CI excludes 0 with at least 20 independent SBOs in each group. Otherwise negative or too sparse.
 - Abandon (unidentified): fewer than 40 SBOs contribute eligible rows, or required D features all unavailable.
 - No threshold, feature, model, seed or sensitivity is changed after the first association is viewed. Deviations get a new dated amendment.
+
+## Amendment A2 (post-hoc, 2026-11-21; written AFTER the v1 results were seen)
+
+v1 results (`h2/H2_RESULTS_v1_UNWEIGHTED_SUPERSEDED.md`) were produced by `h2_eval.py` with defects found in adversarial review
+(Codex sol, read-only): (1) primary "SBO-weighted" AUROC was unweighted (weights default count/count=1); (2) the bootstrap CI used equal-SBO
+weights while the point estimate did not, so the CI did not contain it; (3) E2 baseline A was computed on the B'+D complete-case set (n=290) instead
+of all 294 numeric rows. Because the v1 numbers were seen, every corrected number is POST-HOC and labeled so.
+
+Changes allowed, and only these:
+- Primary and all sensitivities use equal-SBO weights (weight 1/n_events_of_SBO per row), the SAME estimand for point estimate, bootstrap and influence table.
+- Report standalone A at n=294 and the common-set A as a labeled sensitivity.
+- Add one post-hoc secondary control for the instability flag: repeat the flagged-vs-rest error difference within tertile bins of |mean OOF p - 0.5| (bins declared here), cluster bootstrap by SBO, to test whether the flag effect is a mechanical artifact of probabilities near 0.5. The flag finding counts as positive only if the within-bin difference CI excludes 0.
+Unchanged: features, label, model, C, folds (shuffled-group `array_split`, 10 folds, seeds 1..20, which balances group counts, not sample counts; this reading of "GroupKFold" is disclosed),
+bootstrap count 2000 and seed 1, sensitivities, success/negative/abandon rules.
+Disclosures that stay: leave-one-SBO-out reuses primary OOF predictions without refitting; 91 recurrent exons can cross folds via different SBOs (dependence/possible exon-context leakage); B' (S4 RNAplex/RNAcofold) is a proximal same-pipeline complementarity baseline, not independent biology.
