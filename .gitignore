@@ -16,3 +16,9 @@ feng/logs/*
 *.egg-info/
 .pytest_cache/
 .gstack/
+
+# Singh lab unpublished records: do not publish without written lab permission
+Singh Lab Quantified Data - *.csv
+exon 3_7 /
+dcas13d, fusion protein/
+psi25/
