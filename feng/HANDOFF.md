@@ -553,3 +553,10 @@ manifest is incomplete. Empty output renders "no candidates detected under this 
 never "zero risk." Chemistry is mandatory metadata; pooling chemistries prohibited. Claim linter
 blocks "first", "genome-wide safety map", "clinical response", "beats nusinersen",
 "generalizable" unless overridden and logged.
+
+## 2026-11-20 Impact program checkpoint (post-campaign)
+- New dir `conference/model_v2/impact/` (untracked, not committed): BASELINE_INVENTORY.md, evidence_inventory.json, PRIOR_ART.md (user-verified refs; opus worker was `[bio]`-refused, not retried), LAB_FILES_REMEDIATION.md, IMPACT_RESEARCH_PLAN.md.
+- Key finding: Stage-A evidence.json = 19 obs, one on-target SMN2 event, magnitude_eligible false; no public dataset in hand has a complete tested denominator. Next = E0 identifiability audit (no modeling), gate G0 (>=25 ASO-family units, >=3 studies, >=70% join).
+- Plan reviewed (sol low r1 DO-NOT-ADVANCE, 10 findings fixed; terra r2 9/10 + 2 new, fixed). Plan final pending E0 + human decisions.
+- E0 done: E0_AUDIT.md (counts only, G0 not adjudicated). Holgersen = 81 SBOs, 1 study, tested-exon universe NOT local, so H1 blocked pending human decision 2; H2 within-responder (724 events) only feasible option.
+- 2026-11-21 decisions: H2 proceed (H2_PROTOCOL.md), H1 blocked pending author data (request drafted, unsent); prospective proposal draft only; lab permission UNKNOWN, 41 files staged-untracked awaiting user approval of STAGED_UNTRACKING_FOR_APPROVAL.md; 3UP8 blocked. Scoping: no J-output has predictions for S4 events; only H2 Step 0 (responder inventory) is runnable now.
