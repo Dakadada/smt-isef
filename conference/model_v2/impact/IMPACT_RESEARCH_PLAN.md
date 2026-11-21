@@ -288,3 +288,14 @@ Source: `h2/H2_RESULTS.md`; freeze `H2_FREEZE.md` (tag `h2-freeze-20261121`, ame
 - What this does and does not show: it does not show context is useless. Only a narrow, cheap exon-level feature set was tested (MaxEntScan unavailable and dropped; no Pangolin sensitivity; no site-level accessibility, which is undefined for "background" rows). B' is a proximal complementarity-pipeline baseline. Responder-only, one study, 63 ASOs with one carrying 22% of events.
 - Disclosed process issues: v1 had an unapplied weighting bug and a mismatched CI, found by adversarial review and corrected under A2; folds are shuffled-group array_split (balances group counts, not sample counts); 91 exon intervals recur across ASOs; leave-one-ASO-out reuses primary OOF predictions; the evaluation worker model differed from the one requested (sol unavailable at one dispatch).
 - Re-review of A2 (Codex terra, read-only): all A2 code items PASS (weights, cluster bootstrap, E2 n=294, within-bin control, constants). One FAIL, unverifiable: the pre-A2 `h2_eval.py` was never saved or committed, so "nothing else changed" cannot be proven by diff. The run-log statements in `H2_RESULTS.md` ("self-check passed", "no rerun", "no result-driven change") come from the worker and are UNVERIFIED by execution evidence. The identical v1/v2 CI is expected (same estimand, resampling and seed in v1's bootstrap). The post-A2 script is committed with this note, with its hash recorded in the commit.
+
+## 17. What the H2 negative does and does not exclude (derived from reported numbers only; no new compute)
+- Primary delta (E minus B') = +0.0007, 95% cluster-bootstrap CI [-0.0121, 0.0125]. Within this exploratory, responder-conditional,
+  post-hoc-corrected analysis, an AUROC gain from the frozen D features (exon length, GC, flank GC, splice-site-window MFE) above ~0.013
+  is not supported. Small gains below that remain compatible. The no-DG992 sensitivity (+0.0086, CI [-0.0073, 0.0261]) is wider, so a
+  gain up to ~0.026 cannot be excluded when the dominant ASO is removed.
+- Not excluded: other features (placement-dependent accessibility, Pangolin/N-mask, splice-site strength), other labels, or any effect
+  that needs the tested-exon universe (H1). B' (S4 RNAplex/cofold) is a same-pipeline proxy of the complementarity baseline, so D adding
+  nothing is also consistent with D being largely redundant with it.
+- Decision recorded: no H2b with richer features is started. A second look after a negative, on the same 724 events, would be a
+  forking-paths extension; it needs a new dated freeze and explicit user approval.
