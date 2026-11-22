@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual schematic of ISS-N1 regulatory context and proposed ASO mechanisms</title>
+  <desc id="desc">A non-structural, evidence-labeled diagram separating established literature background from proposed hypotheses and from computational measurements.</desc>
+  <defs>
+    <style>
+      .bg { fill:#f7f8fa; }
+      .panel { fill:#ffffff; stroke:#c9d1d9; stroke-width:2; rx:18; }
+      .est { fill:#e8f3ec; stroke:#39734f; stroke-width:2; }
+      .hyp { fill:#fff4dc; stroke:#a66a00; stroke-width:2; stroke-dasharray:10 7; }
+      .comp { fill:#eaf1fb; stroke:#315f91; stroke-width:2; }
+      .warn { fill:#fff0f0; stroke:#a43b3b; stroke-width:2; }
+      .rna { fill:none; stroke:#28323c; stroke-width:7; stroke-linecap:round; }
+      .pair { stroke:#426d9b; stroke-width:2; }
+      .arrow { fill:none; stroke:#59636e; stroke-width:3; marker-end:url(#arrow); }
+      .arrowHyp { fill:none; stroke:#a66a00; stroke-width:3; stroke-dasharray:10 7; marker-end:url(#arrowHyp); }
+      .t { font-family:Arial,Helvetica,sans-serif; fill:#17202a; }
+      .h1 { font-size:31px; font-weight:700; letter-spacing:1px; }
+      .h2 { font-size:21px; font-weight:700; }
+      .body { font-size:17px; }
+      .small { font-size:14px; }
+      .tiny { font-size:12px; }
+      .mono { font-family:"DejaVu Sans Mono",monospace; font-size:15px; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#59636e"/></marker>
+    <marker id="arrowHyp" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#a66a00"/></marker>
+  </defs>
+
+  <rect class="bg" width="1400" height="920"/>
+  <text class="t h1" x="700" y="48" text-anchor="middle">CONCEPTUAL SCHEMATIC — NOT A STRUCTURE</text>
+  <text class="t body" x="700" y="78" text-anchor="middle">Abstract relationships only • no atomic model • no protein–RNA or ASO–protein contacts depicted</text>
+
+  <rect class="panel" x="35" y="105" width="650" height="560"/>
+  <text class="t h2" x="60" y="140">A. ESTABLISHED LITERATURE CONTEXT</text>
+  <text class="t small" x="60" y="164">Evidence mix: one PRIMARY ISTL1/TIA1 paper; reviews and trial protocol SECONDARY</text>
+  <text class="t small" x="60" y="184">Singh 2006 primary not reached; ISS-N1/hnRNP claims remain secondary-sourced</text>
+
+  <path class="rna" d="M80 245 C200 220, 310 265, 430 240 S590 230, 640 250"/>
+  <rect class="comp" x="83" y="205" width="135" height="70" rx="9"/>
+  <text class="t h2" x="150" y="236" text-anchor="middle">SMN2 exon 7</text>
+  <text class="t small" x="150" y="258" text-anchor="middle">abstract block</text>
+  <line x1="218" y1="195" x2="218" y2="286" stroke="#733a7a" stroke-width="4"/>
+  <text class="t small" x="225" y="192">5′ splice site</text>
+
+  <rect class="est" x="310" y="197" width="244" height="92" rx="10"/>
+  <text class="t h2" x="432" y="225" text-anchor="middle">ISS-N1 (+10..+24)</text>
+  <text class="t mono" x="432" y="250" text-anchor="middle">CCAGCAUUAUGAAAG</text>
+  <text class="t small" x="432" y="273" text-anchor="middle">two weak cooperating A1/A2 motifs (reviews)</text>
+
+  <rect class="est" x="334" y="320" width="196" height="55" rx="25"/>
+  <text class="t body" x="432" y="353" text-anchor="middle">hnRNP A1/A2 context</text>
+  <path class="arrow" d="M432 319 L432 292"/>
+  <text class="t tiny" x="444" y="310">reported motif association</text>
+
+  <path class="rna" d="M92 475 C210 420, 330 535, 455 475 S585 430, 630 475"/>
+  <path d="M335 477 C380 390, 470 390, 515 477" fill="none" stroke="#39734f" stroke-width="5"/>
+  <line class="pair" x1="367" y1="433" x2="484" y2="433"/><line class="pair" x1="379" y1="417" x2="472" y2="417"/><line class="pair" x1="394" y1="405" x2="456" y2="405"/>
+  <text class="t h2" x="400" y="535" text-anchor="middle">ISTL1 long-distance stem-loop</text>
+  <text class="t body" x="400" y="560" text-anchor="middle">10C region ↔ ~290 nt into intron 7</text>
+  <text class="t small" x="400" y="584" text-anchor="middle">strands reported 279 nt apart; drawing not to scale</text>
+  <text class="t small" x="400" y="613" text-anchor="middle">3′-strand-blocking ASO reported to correct splicing;</text>
+  <text class="t small" x="400" y="634" text-anchor="middle">reported independent of A1/A2B1 and PTB1</text>
+
+  <rect class="panel" x="715" y="105" width="650" height="560"/>
+  <text class="t h2" x="740" y="140">B. PROPOSED LITERATURE MECHANISMS</text>
+  <text class="t small" x="740" y="164">Dashed amber arrows = hypothesis, not measured contact or outcome</text>
+
+  <path class="rna" d="M755 260 C875 235, 990 275, 1110 250 S1270 245, 1320 265"/>
+  <rect class="comp" x="760" y="220" width="135" height="70" rx="9"/>
+  <text class="t h2" x="827" y="251" text-anchor="middle">exon 7</text>
+  <text class="t small" x="827" y="273" text-anchor="middle">5′ss at right edge</text>
+  <line x1="895" y1="210" x2="895" y2="300" stroke="#733a7a" stroke-width="4"/>
+  <rect class="est" x="1035" y="215" width="235" height="70" rx="10"/>
+  <text class="t h2" x="1152" y="244" text-anchor="middle">ISS-N1 RNA</text>
+  <text class="t small" x="1152" y="268" text-anchor="middle">hybridization target</text>
+
+  <rect class="comp" x="1045" y="315" width="215" height="58" rx="10"/>
+  <text class="t h2" x="1152" y="340" text-anchor="middle">2′-MOE ASO</text>
+  <text class="t small" x="1152" y="361" text-anchor="middle">sequence hybridization icon</text>
+  <line class="pair" x1="1060" y1="305" x2="1060" y2="289"/><line class="pair" x1="1083" y1="305" x2="1083" y2="289"/><line class="pair" x1="1106" y1="305" x2="1106" y2="289"/><line class="pair" x1="1129" y1="305" x2="1129" y2="289"/><line class="pair" x1="1152" y1="305" x2="1152" y2="289"/><line class="pair" x1="1175" y1="305" x2="1175" y2="289"/><line class="pair" x1="1198" y1="305" x2="1198" y2="289"/><line class="pair" x1="1221" y1="305" x2="1221" y2="289"/><line class="pair" x1="1244" y1="305" x2="1244" y2="289"/>
+
+  <rect class="hyp" x="750" y="420" width="275" height="110" rx="12"/>
+  <text class="t h2" x="887" y="450" text-anchor="middle">Hypothesis 1</text>
+  <text class="t body" x="887" y="479" text-anchor="middle">competition with A1/A2 context;</text>
+  <text class="t body" x="887" y="505" text-anchor="middle">U1 site becomes more available</text>
+  <path class="arrowHyp" d="M1070 376 C1020 400, 990 419, 1010 440"/>
+
+  <rect class="hyp" x="1060" y="420" width="275" height="110" rx="12"/>
+  <text class="t h2" x="1197" y="450" text-anchor="middle">Hypothesis 2</text>
+  <text class="t body" x="1197" y="479" text-anchor="middle">RNA secondary-structure</text>
+  <text class="t body" x="1197" y="505" text-anchor="middle">rearrangement</text>
+  <path class="arrowHyp" d="M1205 376 L1200 417"/>
+
+  <rect class="warn" x="750" y="566" width="585" height="73" rx="10"/>
+  <text class="t h2" x="1042" y="595" text-anchor="middle">NOT SHOWN / NOT CLAIMED</text>
+  <text class="t body" x="1042" y="622" text-anchor="middle">specific protein displacement by a 10-mer • restored U1 recruitment • atomic configuration</text>
+
+  <rect class="panel" x="35" y="695" width="1330" height="190"/>
+  <text class="t h2" x="60" y="730">C. WHAT OUR COMPUTATION MEASURES</text>
+  <rect class="comp" x="60" y="755" width="270" height="75" rx="10"/><text class="t body" x="195" y="786" text-anchor="middle">ASO:RNA thermodynamic</text><text class="t body" x="195" y="811" text-anchor="middle">proxies</text>
+  <rect class="comp" x="350" y="755" width="270" height="75" rx="10"/><text class="t body" x="485" y="786" text-anchor="middle">predicted accessibility</text><text class="t body" x="485" y="811" text-anchor="middle">proxies</text>
+  <rect class="comp" x="640" y="755" width="270" height="75" rx="10"/><text class="t body" x="775" y="786" text-anchor="middle">match-abundance and</text><text class="t body" x="775" y="811" text-anchor="middle">geometry/masking proxies</text>
+  <rect class="warn" x="930" y="755" width="405" height="75" rx="10"/><text class="t body" x="1132" y="785" text-anchor="middle">NOT protein binding, U1 recruitment,</text><text class="t body" x="1132" y="811" text-anchor="middle">or splicing outcome</text>
+  <text class="t tiny" x="60" y="858">Sources: PRIMARY PMC3783185 (NAR 41:8144, same ISTL1/TIA1 article); SECONDARY reviews PMC4651915/PMC7105407/PMC3461520 + trial protocol NCT02594124. TSL3: UNVERIFIED-FROM-REPO.</text>
+</svg>

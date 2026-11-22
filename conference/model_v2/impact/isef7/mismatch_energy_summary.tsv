@@ -1,0 +1,13 @@
+state	aso_id	length_nt	mismatch_count	enumerated_variant_count	no_duplex_count	numeric_ddg_count	median_ddg_vs_on_target_kcal_mol	viable_10x_variant_count	viable_10x_variant_fraction
+[candidate]	F18	18	0	1	0	1	0.000000	1	1
+[candidate]	F18	18	1	54	0	54	4.000000	6	0.111111111111
+[candidate]	F18	18	2	1377	30	1347	7.590000	12	0.00871459694989
+[candidate]	F18	18	3	22032	2810	19222	10.410000	10	0.000453885257807
+[candidate]	F14	14	0	1	0	1	0.000000	1	1
+[candidate]	F14	14	1	42	0	42	4.010000	9	0.214285714286
+[candidate]	F14	14	2	819	171	648	5.905000	26	0.031746031746
+[candidate]	F14	14	3	9828	4453	5375	7.900000	28	0.002849002849
+[candidate]	F10	10	0	1	0	1	0.000000	1	1
+[candidate]	F10	10	1	30	10	20	1.900000	6	0.2
+[candidate]	F10	10	2	405	263	142	2.955000	11	0.0271604938272
+[candidate]	F10	10	3	3240	2735	505	4.600000	4	0.00123456790123

@@ -1,0 +1,7 @@
+source_group	date	path	construct	treatments	lane_map	band_identity	replicates	status
+A_exon7_endogenous	7-27	Singh Lab Quantified Data - 7-27 truncated ASOs endogenous (including RT PCR) samples 1-9.csv	endogenous SMN2 exon7	size series+controls (unverified)	missing	unresolved	unknown	blocked
+A_exon7_endogenous	7-28	Singh Lab Quantified Data - 7-28 ASO size comparison w samples 1-9 on endogenous gene (+RT PCR).csv	endogenous SMN2 exon7	size series+controls (unverified)	missing	unresolved	unknown (possible rerun of 7-27)	blocked
+A_exon7_endogenous	7-27+28	conference/model_v2/data/wetlab/SMN2_Exon7_7_27+28_Complete_Data.xlsx	-	-	-	-	-	EXCLUDED (not opened)
+B_exon3_SMN2Sup	7-7	Singh Lab Quantified Data - 7-7-26 ASO 5nM super minigene.csv	SMN2Sup exon3 microwalk	SMN-only, ScrMOE, ASO A-E 5nM	workbook-supplied unverified	supplied unverified	n=1/ASO	exploratory only
+B_exon3_SMN2Sup	7-9	Singh Lab Quantified Data - 7-9-26 ASO 5nm super minigene.csv	SMN2Sup exon3 microwalk	ASO F-K 5nM, no on-gel control	workbook-supplied unverified	supplied unverified	n=1/ASO	exploratory only
+other	-	psi25/ bundle	-	-	-	-	-	EXCLUDED (not opened)

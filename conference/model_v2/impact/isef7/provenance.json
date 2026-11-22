@@ -1,0 +1,35 @@
+{
+  "state": "[candidate]",
+  "analysis": "bounded descriptive aggregation; no genome scan and no new energy scoring",
+  "generation_worktree_state": "audit script and generated outputs were untracked at generation time",
+  "generated_artifacts": {
+    "conference/model_v2/impact/isef7/audit_tradeoff.py": "c335708ede00d896f4308212de9426081bea8c3a6c56c26b386f1a2ed593b563",
+    "conference/model_v2/impact/isef7/mismatch_energy_summary.tsv": "732d7a1a8b7bd74ccbdcd133b18016c2f9770969cfe87d8ee4a623deecba4def",
+    "conference/model_v2/impact/isef7/tradeoff_summary.tsv": "fc5540863fc93e8f57d315ba7cf71f071cf02e3aecd9082086d4faefdcb2ed4c"
+  },
+  "inputs": {
+    "conference/artifacts/item3_energy_variant_scores.tsv": "7d2e7747e4e772afa06166575818a0dc5b17e5c92029a55e16c351454b0d0d8e",
+    "conference/artifacts/item3_energy_filtered_sweep.tsv": "bd9e5ff71f0b1010e6eaf2563156f73b2641d073f6d7ec1f5fc61ce5097d2e2c"
+  },
+  "parameters": {
+    "asos": [
+      "F18",
+      "F14",
+      "F10"
+    ],
+    "mismatch_counts": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "primary_energy_filter_fold": 10,
+    "comparison_energy_filter_fold": 1,
+    "seed": null
+  },
+  "limitations": [
+    "IntaRNA unmodified-RNA proxy is not a calibrated 2-MOE binding model.",
+    "The 1x set can include non-identical variants with energy no weaker than on-target; it is not always a pure exact-sequence count.",
+    "Gene spans include introns and are predictions, not observed off-target effects."
+  ]
+}

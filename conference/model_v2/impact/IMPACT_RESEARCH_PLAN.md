@@ -312,3 +312,21 @@ Source: `h2/H2_RESULTS.md`; freeze `H2_FREEZE.md` (tag `h2-freeze-20261121`, ame
 - v2 numbers: primary +0.0759 [-0.1032, +0.2419]; no-DG992 +0.0875 [-0.1154, +0.2476]; cap-10 +0.0632 [-0.1243, +0.2417]; 48/47/48 SBOs. Verdict NEGATIVE, unchanged. v1 script preserved only outside the repo (scratchpad), so v1-to-v2 diff beyond the listed fixes is not repo-verifiable.
 - Not verified by the review: chromosome-end clipping inside fetch0 (fetch returned no failures: fetch_fail count 0) and the ordinal join row order (join asserts equal key sets).
 - Terra re-review of A3 fixes: ADVANCE (5/5 pass, static review; v1 not in repo so no full diff). H2b closed.
+
+## 19. ISEF Items 1–7 audit and post-H2 decision (2026-11-21)
+
+- H1 remains BLOCKED; H2 is negative for further optimization of the same exon-context features; H2b is inconclusive and does not establish that accessibility is useless. Both retrospective branches are closed without favorable post-hoc searching.
+- [SUPERSEDED by the later completion update below — phase-1 snapshot only] Seven-module verdicts: M1 TESTABLE; M2 BLOCKED for regression/REUSABLE for evidence audit; M3 VERIFIED as a computational artifact but UNSUPPORTED as biological specificity; M4 REUSABLE as a sourced schematic; M5 TESTABLE; M6 VERIFIED as a pipeline null but UNSUPPORTED for zero FPR; M7 BLOCKED pending a versioned expression join.
+- Selected question: the tradeoff between exact/near-exact match abundance and mismatch-energy discrimination across F18/F14/F10. One bounded script aggregates existing Item-3 tables only (`impact/isef7/`); it does no genome scan or new scoring.
+- Bounded result: 10× viable-variant fractions F18/F14/F10 = 0.00124/0.00599/0.00598; 10× transcript-compatible gene counts = 2/421/12,532. Under the unmodified-RNA proxy, F10's modeled mismatch discrimination does not offset its match abundance. This is descriptive, not an observed off-target, FPR, safety, or MOE-binding result.
+- Deliverables: `ISEF_1_TO_7_INTEGRATION_PLAN.md`, `ISEF_1_TO_7_CLAIM_AUDIT.md`, `POST_H2_RESEARCH_DECISION.md`, and `ISEF_PAPER_POSTER_OUTLINE.md`.
+
+## 20. ISEF Items 1–7 autonomous-run results (2026-11-22)
+
+- M1 **DONE—EXPLORATORY proxy**: F18/F14/F10 sequence, orientation, and register verified; ViennaRNA/RNAduplex models unmodified RNA:RNA only. Mg2+ is unsupported and no MOE calibration is claimed.
+- M2 audit **COMPLETE**; regression **BLOCKED** by the lane map, amplicon-size/sequence anchor, replicate structure, authorization, and authenticated 3′UP8 placement. Excluded workbooks and sealed outcomes were not used.
+- M3 and M6 remain **REUSABLE** computational artifacts, not biological specificity, FPR, or safety evidence.
+- M4 **COMPLETE** conceptual schematic; Terra **ADVANCE**. Its evidence is one primary ISTL1/TIA1-site paper plus secondary reviews/protocol; TSL3 remains `UNVERIFIED-FROM-REPO`.
+- M5 **DONE—EXPLORATORY proxy**: fixed-register F10/F18 relative single-edit ddG ratio 2.0544 [1.5598, 2.4455] internal-only and 2.0999 [1.0770, 2.2977] all-edit. Perfect-match-dG normalization is a sensitivity caveat; RNAduplex re-optimization is not robust [0.9536, 2.2635]. Unmodified RNA only.
+- M7 **BLOCKED** pending Adult GTEx v10 gene-median TPM plus per-ASO site/locus tables with versioned Ensembl gene IDs and required provenance/aggregation fields.
+- Honest headline: the current proxies expose a length tradeoff, but do not establish F10 superiority or any biological discovery; a chemistry-matched, denominator-complete prospective test is still required.

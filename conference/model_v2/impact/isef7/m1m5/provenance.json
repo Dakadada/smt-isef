@@ -1,0 +1,89 @@
+{
+  "capabilities": {
+    "Mg2+": "NOT_SUPPORTED",
+    "Na+": "SUPPORTED (--salt, M)",
+    "fixed_register": "SUPPORTED by ViennaRNA fold_compound.eval_structure; G:U retained; other terminal edits are external unpaired bases and other internal edits are symmetric 1x1 loops",
+    "indels": "NOT_COMPUTED; no anchored indel model",
+    "temperature": "SUPPORTED (-T)"
+  },
+  "parameters": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261121,
+    "double_substitution": {
+      "A": "C",
+      "C": "G",
+      "G": "U",
+      "U": "A"
+    },
+    "mg_mM": [
+      0.0,
+      1.5
+    ],
+    "na_mM": [
+      50.0,
+      150.0,
+      300.0
+    ],
+    "primary_salt_molar": 1.021,
+    "primary_temperature_c": 37.0,
+    "temperatures_c": [
+      32.0,
+      37.0,
+      42.0
+    ]
+  },
+  "prior_v1_sha256": {
+    "README.md": "c68adfb7085ccda170d6b5816f3c27fb270f1ed8935798d6ac64fe291a84046f",
+    "SHA256SUMS": "1ea17b8cd639ece2c1f5063dab13746d60d79204b1c918094ef6117ff100793e",
+    "mismatch_variants.tsv": "1458d93492924fa465e469e2bf769cc0b6cbbb6dbc1720998f9e6a5772599162",
+    "model_summary.tsv": "05fd95dce55d5aaeaaa2d31f3c0eda64c93b192db315223bb1c08376693ecde0",
+    "occupancy_selectivity.tsv": "5255e71d7f8298942a69e2447cb9d2e217e6adf60b389e8997f2e300426e440e",
+    "position_summary.tsv": "7d4c8139ca5b44516f69a0a3b4897a4cf46b06589865ec1088459fe0cdc84360",
+    "provenance.json": "657a76e1ca92e9af9fd4322d56e28f7238527ad84d0fa8fc3237620ccf8d2da4",
+    "results.json": "ac0d0706efccca1e0cb4d9791cc61a9e35fc268faa0d9902e046a2a324a1ddd1",
+    "run_m1m5.py": "5f4a6f96608437654c12a42fc88caae699030287b75efc6e47518938f61ccd60",
+    "sensitivity_grid.tsv": "9b0cc63da80bd21e61ccb1042d77badbd3d6a67c48dd7fd1238961559e724157",
+    "sequence_verification.tsv": "649d78614ba00665231b646eed5e853bc74d42bf23abdd90fb9cbaf87f6d647d"
+  },
+  "prior_v2_sha256": {
+    "README.md": "81e62d2347368af075e77d69fa93ecbee7cf2f957c82ad1db1d1c15c7c8f86ce",
+    "SHA256SUMS": "2056b5de3f319f081a3c8573e86e542952bbde5418f6eb213bb0a10bea696186",
+    "designed_mutant_ensemble_proxy.tsv": "460d3772fad826963fce75f61dd622d4b36e1fd890bb4d23f8080658cea082dd",
+    "mismatch_variants.tsv": "39b44ffda417bfbb6446cf49e12774035a74b138697becce1d0b2a0f10cd7b17",
+    "model_summary.tsv": "80c49653936d666d9fb9795fd2eaa82fd71250f05ac461f22f7528d78f43bec9",
+    "position_summary.tsv": "f5736937febc175af546f891d9a19ad26b7c7d3c6d89104b9821db5b4fe0fd07",
+    "provenance.json": "3c59e18a967164ea60e8d747138565abfd467132b90665cc2a58a38ed66268a0",
+    "results.json": "1fc2601d6867a67f8b69a5eff3914fbfff390a158ef1343550bbbf5b1473e4f5",
+    "run_m1m5.py": "d2b55fb84503c35d6698e5c6946fbea739d458c0eb16256a353c50c52b568957",
+    "sensitivity_grid.tsv": "9b0cc63da80bd21e61ccb1042d77badbd3d6a67c48dd7fd1238961559e724157",
+    "sequence_verification.tsv": "649d78614ba00665231b646eed5e853bc74d42bf23abdd90fb9cbaf87f6d647d",
+    "test_run_m1m5.py": "fa77a7e12587e9f3b2afd34ab61fc76fe05558989f8419d2719ea5c8a7e4395b"
+  },
+  "sha256_inputs_and_script": {
+    "conference/artifacts/item1_README.md": "e9f286481556c0a45c64bacc90a8a4017a4d811a5e12448924da7c9c4058a4e2",
+    "conference/artifacts/item1_dg_raw.tsv": "231d2651d93ff7d7450b8135b29378a5e93822123e76186c9946e8c4b830df1c",
+    "conference/artifacts/item1_provenance.json": "41ea68f727f700db665d51059a7f18f30c082c534d0a9bca8c8190dd12cd61a5",
+    "conference/aso_pipeline/sequences.py": "fb47f19f1b9f8415d1f9ca8ccf0fe3d387b9edbbb360d4941a2f2aeaed80110a",
+    "conference/model_v2/impact/isef7/m1m5/run_m1m5.py": "23d0c8ff063a931a3c4fa1d1be323c977466cfc9b138d03f2cb423e595051456",
+    "conference/model_v2/trans_intervention.py": "c999351a039fcea33f0d9c9b9f7d049f2b4a9b46af217f129f0041b45582feb0"
+  },
+  "sha256_outputs": {
+    "README.md": "3d614929b2d903a5098000190f958ed5abb55795245a0657e20ab0217817871f",
+    "designed_mutant_ensemble_proxy.tsv": "460d3772fad826963fce75f61dd622d4b36e1fd890bb4d23f8080658cea082dd",
+    "mismatch_variants.tsv": "02567bd46091ab8478d9aa1401d69457b2c054d5de499a089d31333397b3d9ad",
+    "model_summary.tsv": "56d7f020444073090fdd35c7f67fadffaed5ae0dbe03b2d01b632758c7330e71",
+    "position_summary.tsv": "f5736937febc175af546f891d9a19ad26b7c7d3c6d89104b9821db5b4fe0fd07",
+    "results.json": "07ebdee5360eda36f3a357c15a53480ac998ca496d5177879a54a2de26836f93",
+    "sensitivity_grid.tsv": "9b0cc63da80bd21e61ccb1042d77badbd3d6a67c48dd7fd1238961559e724157",
+    "sequence_verification.tsv": "649d78614ba00665231b646eed5e853bc74d42bf23abdd90fb9cbaf87f6d647d"
+  },
+  "tools": {
+    "NUPACK": "NOT_IMPORTABLE",
+    "NUPACK_executable": "NOT_FOUND_ON_PATH",
+    "RNAduplex": "RNAduplex 2.7.2",
+    "ViennaRNA_python": "IMPORTABLE 2.7.2",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.14.0-687.39.1.el9_8.x86_64-x86_64-with-glibc2.28",
+    "python": "3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]"
+  }
+}

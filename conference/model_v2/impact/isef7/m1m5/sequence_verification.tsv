@@ -1,0 +1,4 @@
+aso_id	length_nt	aso_rna_5to3	source_record_rna_5to3	source_match	trans_intervention_rna_5to3	trans_intervention_match	item1_aso_rna_5to3	item1_aso_match	target_rna_5to3	reverse_complement_match	target_register_intron7	item1_target_rna_5to3	item1_target_match	item1_context_start_1based	item1_context_end_1based	item1_register_match	prompt_iss_n1_15nt	prompt_motif_relation
+F18	18	UCACUUUCAUAAUGCUGG	UCACUUUCAUAAUGCUGG	True	UCACUUUCAUAAUGCUGG	True	UCACUUUCAUAAUGCUGG	True	CCAGCAUUAUGAAAGUGA	True	+10..+27	CCAGCAUUAUGAAAGUGA	True	10	27	True	CCAGCAUUAUGAAAG	target_extends_prompt
+F14	14	UUUCAUAAUGCUGG	UUUCAUAAUGCUGG	True	UUUCAUAAUGCUGG	True	UUUCAUAAUGCUGG	True	CCAGCAUUAUGAAA	True	+10..+23	CCAGCAUUAUGAAA	True	10	23	True	CCAGCAUUAUGAAAG	prompt_prefix
+F10	10	AUAAUGCUGG	AUAAUGCUGG	True	AUAAUGCUGG	True	AUAAUGCUGG	True	CCAGCAUUAU	True	+10..+19	CCAGCAUUAU	True	10	19	True	CCAGCAUUAUGAAAG	prompt_prefix

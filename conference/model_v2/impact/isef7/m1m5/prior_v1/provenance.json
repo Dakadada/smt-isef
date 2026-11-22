@@ -1,0 +1,60 @@
+{
+  "capabilities": {
+    "Mg2+": "NOT_SUPPORTED",
+    "Na+": "SUPPORTED (--salt, M)",
+    "indels": "NOT_COMPUTED; no anchored indel model",
+    "temperature": "SUPPORTED (-T)"
+  },
+  "parameters": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261121,
+    "double_substitution": {
+      "A": "C",
+      "C": "G",
+      "G": "U",
+      "U": "A"
+    },
+    "mg_mM": [
+      0.0,
+      1.5
+    ],
+    "na_mM": [
+      50.0,
+      150.0,
+      300.0
+    ],
+    "primary_salt_molar": 1.021,
+    "primary_temperature_c": 37.0,
+    "temperatures_c": [
+      32.0,
+      37.0,
+      42.0
+    ]
+  },
+  "sha256_inputs_and_script": {
+    "conference/artifacts/item1_README.md": "e9f286481556c0a45c64bacc90a8a4017a4d811a5e12448924da7c9c4058a4e2",
+    "conference/artifacts/item1_dg_raw.tsv": "231d2651d93ff7d7450b8135b29378a5e93822123e76186c9946e8c4b830df1c",
+    "conference/artifacts/item1_provenance.json": "41ea68f727f700db665d51059a7f18f30c082c534d0a9bca8c8190dd12cd61a5",
+    "conference/aso_pipeline/sequences.py": "fb47f19f1b9f8415d1f9ca8ccf0fe3d387b9edbbb360d4941a2f2aeaed80110a",
+    "conference/model_v2/impact/isef7/m1m5/run_m1m5.py": "5f4a6f96608437654c12a42fc88caae699030287b75efc6e47518938f61ccd60",
+    "conference/model_v2/trans_intervention.py": "c999351a039fcea33f0d9c9b9f7d049f2b4a9b46af217f129f0041b45582feb0"
+  },
+  "sha256_outputs": {
+    "mismatch_variants.tsv": "1458d93492924fa465e469e2bf769cc0b6cbbb6dbc1720998f9e6a5772599162",
+    "model_summary.tsv": "05fd95dce55d5aaeaaa2d31f3c0eda64c93b192db315223bb1c08376693ecde0",
+    "occupancy_selectivity.tsv": "5255e71d7f8298942a69e2447cb9d2e217e6adf60b389e8997f2e300426e440e",
+    "position_summary.tsv": "7d4c8139ca5b44516f69a0a3b4897a4cf46b06589865ec1088459fe0cdc84360",
+    "results.json": "ac0d0706efccca1e0cb4d9791cc61a9e35fc268faa0d9902e046a2a324a1ddd1",
+    "sensitivity_grid.tsv": "9b0cc63da80bd21e61ccb1042d77badbd3d6a67c48dd7fd1238961559e724157",
+    "sequence_verification.tsv": "649d78614ba00665231b646eed5e853bc74d42bf23abdd90fb9cbaf87f6d647d"
+  },
+  "tools": {
+    "NUPACK": "NOT_IMPORTABLE",
+    "NUPACK_executable": "NOT_FOUND_ON_PATH",
+    "RNAduplex": "RNAduplex 2.7.2",
+    "ViennaRNA_python": "IMPORTABLE 2.7.2",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.14.0-687.39.1.el9_8.x86_64-x86_64-with-glibc2.28",
+    "python": "3.11.16 | packaged by conda-forge | (main, Aug 21 2026, 22:44:51) [GCC 14.4.0]"
+  }
+}

@@ -153,3 +153,25 @@ The following language is not supported:
 | Ottesen et al., *NAR Molecular Medicine* 3(1):ugag002 (2026), PMID 41551726, PMCID PMC12805893, DOI 10.1093/narmme/ugag002; GSE307431 | **Resolved** | F18MOE/POLR2H study and associated GEO accession. |
 
 All citation records specifically resolved for this review are reflected above. Patent claim scope, national rights, patentability, and FTO remain matters for separate counsel review.
+
+## 12. Contribution ledger entry — ISEF Items 1–7 audit (2026-11-21)
+
+| Contribution | Evidence state | Originality boundary | Reproducible artifact |
+|---|---|---|---|
+| Evidence-state integration of seven ASO modules | Audit/framework | Original synthesis; individual thermodynamic, matching, accessibility, mismatch, and expression features are established methods | `conference/model_v2/impact/ISEF_1_TO_7_INTEGRATION_PLAN.md` |
+| Claim-by-claim separation of established biology, computational inference, speculation, and unsupported translation | Audit/framework | Original project governance, not a biological discovery | `conference/model_v2/impact/ISEF_1_TO_7_CLAIM_AUDIT.md` |
+| Bounded comparison of ≤3-mismatch energetic viability against existing energy-filtered genomic abundance for F18/F14/F10 | Computational `[candidate]`, descriptive | Potentially useful comparison; not a first claim for length, mismatch, chemistry, or ISS-N1 biology; novelty beyond repository prior art is unverified | `conference/model_v2/impact/isef7/audit_tradeoff.py`, source-hashed TSVs and provenance |
+| Negative-aware post-H2 research decision | Decision record | Stops post-hoc feature searching; no efficacy/specificity/FPR/safety claim | `conference/model_v2/impact/POST_H2_RESEARCH_DECISION.md` |
+
+No prospective validation, modified-chemistry calibration, tested negative universe, or clinical/safety contribution is claimed. The selected computational result remains distinguishable from published biology only as a transparent comparison of two proxy tendencies; any stronger literature-novelty claim is `UNVERIFIED-FROM-REPO`.
+
+## 13. Contribution ledger entry — ISEF Items 1–7 autonomous run (2026-11-22)
+
+| Result | What is ours | What is established / not ours | Claim boundary |
+|---|---|---|---|
+| M1/M5 bounded thermodynamic work | Sequence/register verification; reproducible fixed-register and RNAduplex proxy comparison; explicit robustness and normalization audit | ISS-N1 targeting, length/register/mismatch effects, and RNA nearest-neighbor modeling are established | Unmodified RNA only; Mg2+ and MOE calibration unsupported; no binding, efficacy, specificity, or safety discovery |
+| M2 evidence audit | Source inventory and a documented decision that regression is unidentifiable | The underlying unpublished lab records and established assay concepts are not ours | No excluded values used; audit complete, regression blocked |
+| M4 mechanism schematic | Source-bounded conceptual integration and explicit `NOT MEASURED` fence | ISS-N1 biology and ISTL1/TIA1 observations are prior literature | One primary ISTL1/TIA1-site paper plus secondary sources; TSL3 unverified; no new contact mechanism |
+| M3/M6/M7 integration | Reproducible reuse/classification of existing proxies and exact M7 data request | Genome matching, shuffle nulls, and GTEx annotation are established methods | M3/M6 reusable only; M7 blocked; no biological discovery |
+
+Nothing in this run is claimed as a biological discovery. “F10 is the superior precision candidate” remains a hypothesis, presently disfavored by match-abundance proxies and untested under a chemistry-matched prospective design.

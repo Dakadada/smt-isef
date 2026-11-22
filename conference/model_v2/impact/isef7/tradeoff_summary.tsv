@@ -1,0 +1,4 @@
+state	aso_id	length_nt	variants_hamming_le_3	viable_10x_variant_count	viable_10x_variant_fraction	one_x_energy_filtered_exact_alignments	one_x_energy_filtered_genes	ten_x_energy_filtered_exact_alignments	ten_x_energy_filtered_genes	raw_bowtie_v3_genes
+[candidate]	F18	18	23464	29	0.00123593590181	2	2	3	2	1518
+[candidate]	F14	14	10690	64	0.00598690364827	53	19	910	421	37713
+[candidate]	F10	10	3676	22	0.00598476605005	7778	2785	51663	12532	71148

@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "F10": 75,
+    "F14": 133,
+    "F18": 207
+  },
+  "model_summaries": [
+    {
+      "additive_position_r2": 0.8774410131198478,
+      "aso_id": "F18",
+      "bootstrap_n": 10000,
+      "bootstrap_seed": 20261121,
+      "count_only_r2": 0.535713451173855,
+      "incremental_position_r2": 0.34172756194599274,
+      "incremental_position_r2_ci_high": 0.4407051500708445,
+      "incremental_position_r2_ci_low": 0.2696777962733838,
+      "n_variants": 207
+    },
+    {
+      "additive_position_r2": 0.8823627143878668,
+      "aso_id": "F14",
+      "bootstrap_n": 10000,
+      "bootstrap_seed": 20261121,
+      "count_only_r2": 0.4126560710388649,
+      "incremental_position_r2": 0.4697066433490019,
+      "incremental_position_r2_ci_high": 0.6055256195569914,
+      "incremental_position_r2_ci_low": 0.3606071175981472,
+      "n_variants": 133
+    },
+    {
+      "additive_position_r2": 0.8636517549746214,
+      "aso_id": "F10",
+      "bootstrap_n": 10000,
+      "bootstrap_seed": 20261121,
+      "count_only_r2": 0.3393308197581274,
+      "incremental_position_r2": 0.524320935216494,
+      "incremental_position_r2_ci_high": 0.6958843789945843,
+      "incremental_position_r2_ci_low": 0.3742832384089415,
+      "n_variants": 75
+    }
+  ],
+  "perfect_match_dg_kcal_mol": {
+    "F10": -12.8,
+    "F14": -19.2,
+    "F18": -27.9
+  },
+  "predeclared_decision": {
+    "bootstrap_n": 10000,
+    "bootstrap_seed": 20261121,
+    "ci_rule": "95% CI lower bound > 1.0",
+    "decision": "SUPPORTED",
+    "f10_over_f18_ratio": 1.3185763888888888,
+    "near_zero_dg_instability": false,
+    "postreview_cluster_robust": false,
+    "postreview_position_cluster_bootstrap_ci_high": 2.263521634615384,
+    "postreview_position_cluster_bootstrap_ci_low": 0.9536132812499999,
+    "ratio_ci_high": 2.1796874999999996,
+    "ratio_ci_low": 1.0100990853658536,
+    "relative_single_penalty": {
+      "F10": 0.19140625,
+      "F14": 0.20572916666666669,
+      "F18": 0.14516129032258066
+    },
+    "threshold_ratio": 1.25
+  },
+  "proxy": "unmodified RNA:RNA only",
+  "sensitivity_not_supported_rows": 54,
+  "sensitivity_supported_rows": 27,
+  "state": "[candidate]"
+}

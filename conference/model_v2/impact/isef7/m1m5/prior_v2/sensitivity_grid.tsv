@@ -1,0 +1,82 @@
+aso_id	temperature_c	na_mM	requested_mg_mM	status	dg_kcal_mol	structure_raw	note
+F18	32.0	50.0	UNSPECIFIED	OK_MG_UNMODELED	-30.070000	((((((((((((((((((&))))))))))))))))))   1,18  :   1,18  (-30.07)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F18	32.0	50.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	32.0	50.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	32.0	150.0	UNSPECIFIED	OK_MG_UNMODELED	-30.070000	((((((((((((((((((&))))))))))))))))))   1,18  :   1,18  (-30.07)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F18	32.0	150.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	32.0	150.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	32.0	300.0	UNSPECIFIED	OK_MG_UNMODELED	-30.070000	((((((((((((((((((&))))))))))))))))))   1,18  :   1,18  (-30.07)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F18	32.0	300.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	32.0	300.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	37.0	50.0	UNSPECIFIED	OK_MG_UNMODELED	-27.900000	((((((((((((((((((&))))))))))))))))))   1,18  :   1,18  (-27.90)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F18	37.0	50.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	37.0	50.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	37.0	150.0	UNSPECIFIED	OK_MG_UNMODELED	-27.900000	((((((((((((((((((&))))))))))))))))))   1,18  :   1,18  (-27.90)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F18	37.0	150.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	37.0	150.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	37.0	300.0	UNSPECIFIED	OK_MG_UNMODELED	-27.900000	((((((((((((((((((&))))))))))))))))))   1,18  :   1,18  (-27.90)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F18	37.0	300.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	37.0	300.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	42.0	50.0	UNSPECIFIED	OK_MG_UNMODELED	-25.580000	((((((((((((((((((&))))))))))))))))))   1,18  :   1,18  (-25.58)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F18	42.0	50.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	42.0	50.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	42.0	150.0	UNSPECIFIED	OK_MG_UNMODELED	-25.580000	((((((((((((((((((&))))))))))))))))))   1,18  :   1,18  (-25.58)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F18	42.0	150.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	42.0	150.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	42.0	300.0	UNSPECIFIED	OK_MG_UNMODELED	-25.580000	((((((((((((((((((&))))))))))))))))))   1,18  :   1,18  (-25.58)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F18	42.0	300.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F18	42.0	300.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	32.0	50.0	UNSPECIFIED	OK_MG_UNMODELED	-20.710000	((((((((((((((&))))))))))))))   1,14  :   1,14  (-20.71)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F14	32.0	50.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	32.0	50.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	32.0	150.0	UNSPECIFIED	OK_MG_UNMODELED	-20.710000	((((((((((((((&))))))))))))))   1,14  :   1,14  (-20.71)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F14	32.0	150.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	32.0	150.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	32.0	300.0	UNSPECIFIED	OK_MG_UNMODELED	-20.710000	((((((((((((((&))))))))))))))   1,14  :   1,14  (-20.71)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F14	32.0	300.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	32.0	300.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	37.0	50.0	UNSPECIFIED	OK_MG_UNMODELED	-19.200000	.(((((((((((((&))))))))))))).   1,14  :   1,14  (-19.20)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F14	37.0	50.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	37.0	50.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	37.0	150.0	UNSPECIFIED	OK_MG_UNMODELED	-19.200000	.(((((((((((((&))))))))))))).   1,14  :   1,14  (-19.20)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F14	37.0	150.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	37.0	150.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	37.0	300.0	UNSPECIFIED	OK_MG_UNMODELED	-19.200000	.(((((((((((((&))))))))))))).   1,14  :   1,14  (-19.20)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F14	37.0	300.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	37.0	300.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	42.0	50.0	UNSPECIFIED	OK_MG_UNMODELED	-17.620000	.(((((((((((((&))))))))))))).   1,14  :   1,14  (-17.62)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F14	42.0	50.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	42.0	50.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	42.0	150.0	UNSPECIFIED	OK_MG_UNMODELED	-17.620000	.(((((((((((((&))))))))))))).   1,14  :   1,14  (-17.62)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F14	42.0	150.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	42.0	150.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	42.0	300.0	UNSPECIFIED	OK_MG_UNMODELED	-17.620000	.(((((((((((((&))))))))))))).   1,14  :   1,14  (-17.62)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F14	42.0	300.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F14	42.0	300.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	32.0	50.0	UNSPECIFIED	OK_MG_UNMODELED	-13.940000	((((((((((&))))))))))   1,10  :   1,10  (-13.94)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F10	32.0	50.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	32.0	50.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	32.0	150.0	UNSPECIFIED	OK_MG_UNMODELED	-13.940000	((((((((((&))))))))))   1,10  :   1,10  (-13.94)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F10	32.0	150.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	32.0	150.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	32.0	300.0	UNSPECIFIED	OK_MG_UNMODELED	-13.940000	((((((((((&))))))))))   1,10  :   1,10  (-13.94)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F10	32.0	300.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	32.0	300.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	37.0	50.0	UNSPECIFIED	OK_MG_UNMODELED	-12.800000	((((((((((&))))))))))   1,10  :   1,10  (-12.80)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F10	37.0	50.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	37.0	50.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	37.0	150.0	UNSPECIFIED	OK_MG_UNMODELED	-12.800000	((((((((((&))))))))))   1,10  :   1,10  (-12.80)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F10	37.0	150.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	37.0	150.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	37.0	300.0	UNSPECIFIED	OK_MG_UNMODELED	-12.800000	((((((((((&))))))))))   1,10  :   1,10  (-12.80)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F10	37.0	300.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	37.0	300.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	42.0	50.0	UNSPECIFIED	OK_MG_UNMODELED	-11.590000	((((((((((&))))))))))   1,10  :   1,10  (-11.59)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F10	42.0	50.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	42.0	50.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	42.0	150.0	UNSPECIFIED	OK_MG_UNMODELED	-11.590000	((((((((((&))))))))))   1,10  :   1,10  (-11.59)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F10	42.0	150.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	42.0	150.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	42.0	300.0	UNSPECIFIED	OK_MG_UNMODELED	-11.590000	((((((((((&))))))))))   1,10  :   1,10  (-11.59)	T/Na computation only; RNAduplex has no Mg2+ parameter
+F10	42.0	300.0	0.0	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
+F10	42.0	300.0	1.5	NOT_SUPPORTED			requested Mg2+ value cannot be passed to RNAduplex 2.7.2
