@@ -14,14 +14,13 @@ Entry point for anyone (Claude or Codex) picking up the `feng/` arm. The old
 ## ▶ RESUME ON "hi" (2026-11-22) — read this first
 If the user just says "hi"/"hey": reply in 3 lines max, no questions, then act on the default below.
 STATE: ISEF 1-7 + scientific validation pass CLOSED (terra ADVANCE). Nothing running; no monitors/crons.
-Last push = 9eca44d (user-authorized). LOCAL, UNCOMMITTED/UNPUSHED: impact/isef7/{SALT_PARAMETER_AUDIT,
-M1_M5_ADVERSARIAL_VALIDATION,REVIEW_CLOSURE_LEDGER,SCIENTIFIC_GO_NO_GO}.md, isef7/validation/, isef7/m7/ new files,
-status-doc edits. Exclude from any commit: docs/superpowers/ stray file, ops/logs/, __pycache__, gitignored GTEx data.
+Last push = 35bbb24 (user-authorized, 2026-11-22; pushed to origin/model-v2-explore). Working tree CLEAN except untracked
+ops/logs/ (user: logs NOT ok to push; never commit them). Still exclude: docs/superpowers/ stray files unless asked, __pycache__, gitignored GTEx data.
 VERDICT: no discovery. F10 "disproportion" = perfect-match-dG normalization artifact; RNAduplex --salt no-op;
 2/421/12,532 off-target counts = combinatorics; reproducible methods/negative-results audit only.
 PENDING USER DECISION (offer once, then wait): "go" = reduced-scope proxy-validation study (RNA:RNA ViennaRNA proxy
-vs published modified-ASO thermodynamics; criteria in impact/isef7/SCIENTIFIC_GO_NO_GO.md + validation/PROXY_BENCHMARK_FEASIBILITY.md);
-"push" = stage explicit validation files, commit (trailer Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>), `git push origin model-v2-explore`, NO force.
+vs published modified-ASO thermodynamics; criteria in impact/isef7/SCIENTIFIC_GO_NO_GO.md + validation/PROXY_BENCHMARK_FEASIBILITY.md).
+Push recipe if asked again: `git add -A -- . ':!conference/model_v2/ops/logs'`, commit (trailer Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>), `git push`, NO force.
 HARD GATES (never without user approval): push/history rewrite, Singh-lab/unpublished data, excluded exon-7 workbook,
 3'UP8 placement, author contact, new lab experiments, genome-scale compute. "opus" = opus 4.8. Codex via CLI
 (`codex exec -m gpt-5.6-{sol|terra|luna} ... -C /home/dashii/smt-isef`), MCP is down; use pid-exit monitors.
