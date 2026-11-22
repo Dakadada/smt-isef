@@ -1,0 +1,49 @@
+tool	aso_id	temperature_c	salt_molar	dg_kcal_mol	fixed_structure
+RNAduplex	F10	32.0	0.05	-13.94	NO; tool re-optimizes
+RNAeval	F10	32.0	0.05	-11.67	YES; full perfect-match register
+RNAduplex	F10	32.0	0.15	-13.94	NO; tool re-optimizes
+RNAeval	F10	32.0	0.15	-12.8	YES; full perfect-match register
+RNAduplex	F10	32.0	0.3	-13.94	NO; tool re-optimizes
+RNAeval	F10	32.0	0.3	-13.29	YES; full perfect-match register
+RNAduplex	F10	32.0	1.021	-13.94	NO; tool re-optimizes
+RNAeval	F10	32.0	1.021	-13.94	YES; full perfect-match register
+RNAduplex	F10	37.0	0.05	-12.8	NO; tool re-optimizes
+RNAeval	F10	37.0	0.05	-10.53	YES; full perfect-match register
+RNAduplex	F10	37.0	0.15	-12.8	NO; tool re-optimizes
+RNAeval	F10	37.0	0.15	-11.66	YES; full perfect-match register
+RNAduplex	F10	37.0	0.3	-12.8	NO; tool re-optimizes
+RNAeval	F10	37.0	0.3	-12.15	YES; full perfect-match register
+RNAduplex	F10	37.0	1.021	-12.8	NO; tool re-optimizes
+RNAeval	F10	37.0	1.021	-12.8	YES; full perfect-match register
+RNAduplex	F10	42.0	0.05	-11.59	NO; tool re-optimizes
+RNAeval	F10	42.0	0.05	-9.32	YES; full perfect-match register
+RNAduplex	F10	42.0	0.15	-11.59	NO; tool re-optimizes
+RNAeval	F10	42.0	0.15	-10.45	YES; full perfect-match register
+RNAduplex	F10	42.0	0.3	-11.59	NO; tool re-optimizes
+RNAeval	F10	42.0	0.3	-10.94	YES; full perfect-match register
+RNAduplex	F10	42.0	1.021	-11.59	NO; tool re-optimizes
+RNAeval	F10	42.0	1.021	-11.59	YES; full perfect-match register
+RNAduplex	F18	32.0	0.05	-30.07	NO; tool re-optimizes
+RNAeval	F18	32.0	0.05	-27.0	YES; full perfect-match register
+RNAduplex	F18	32.0	0.15	-30.07	NO; tool re-optimizes
+RNAeval	F18	32.0	0.15	-28.69	YES; full perfect-match register
+RNAduplex	F18	32.0	0.3	-30.07	NO; tool re-optimizes
+RNAeval	F18	32.0	0.3	-29.34	YES; full perfect-match register
+RNAduplex	F18	32.0	1.021	-30.07	NO; tool re-optimizes
+RNAeval	F18	32.0	1.021	-30.07	YES; full perfect-match register
+RNAduplex	F18	37.0	0.05	-27.9	NO; tool re-optimizes
+RNAeval	F18	37.0	0.05	-24.83	YES; full perfect-match register
+RNAduplex	F18	37.0	0.15	-27.9	NO; tool re-optimizes
+RNAeval	F18	37.0	0.15	-26.52	YES; full perfect-match register
+RNAduplex	F18	37.0	0.3	-27.9	NO; tool re-optimizes
+RNAeval	F18	37.0	0.3	-27.17	YES; full perfect-match register
+RNAduplex	F18	37.0	1.021	-27.9	NO; tool re-optimizes
+RNAeval	F18	37.0	1.021	-27.9	YES; full perfect-match register
+RNAduplex	F18	42.0	0.05	-25.58	NO; tool re-optimizes
+RNAeval	F18	42.0	0.05	-22.51	YES; full perfect-match register
+RNAduplex	F18	42.0	0.15	-25.58	NO; tool re-optimizes
+RNAeval	F18	42.0	0.15	-24.2	YES; full perfect-match register
+RNAduplex	F18	42.0	0.3	-25.58	NO; tool re-optimizes
+RNAeval	F18	42.0	0.3	-24.85	YES; full perfect-match register
+RNAduplex	F18	42.0	1.021	-25.58	NO; tool re-optimizes
+RNAeval	F18	42.0	1.021	-25.58	YES; full perfect-match register

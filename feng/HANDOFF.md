@@ -11,6 +11,23 @@ Entry point for anyone (Claude or Codex) picking up the `feng/` arm. The old
 > `feng/HANDOFF_ARCHIVE.md`. This file = LIVE state + evergreen orientation only.
 
 ---
+## ▶ RESUME ON "hi" (2026-11-22) — read this first
+If the user just says "hi"/"hey": reply in 3 lines max, no questions, then act on the default below.
+STATE: ISEF 1-7 + scientific validation pass CLOSED (terra ADVANCE). Nothing running; no monitors/crons.
+Last push = 9eca44d (user-authorized). LOCAL, UNCOMMITTED/UNPUSHED: impact/isef7/{SALT_PARAMETER_AUDIT,
+M1_M5_ADVERSARIAL_VALIDATION,REVIEW_CLOSURE_LEDGER,SCIENTIFIC_GO_NO_GO}.md, isef7/validation/, isef7/m7/ new files,
+status-doc edits. Exclude from any commit: docs/superpowers/ stray file, ops/logs/, __pycache__, gitignored GTEx data.
+VERDICT: no discovery. F10 "disproportion" = perfect-match-dG normalization artifact; RNAduplex --salt no-op;
+2/421/12,532 off-target counts = combinatorics; reproducible methods/negative-results audit only.
+PENDING USER DECISION (offer once, then wait): "go" = reduced-scope proxy-validation study (RNA:RNA ViennaRNA proxy
+vs published modified-ASO thermodynamics; criteria in impact/isef7/SCIENTIFIC_GO_NO_GO.md + validation/PROXY_BENCHMARK_FEASIBILITY.md);
+"push" = stage explicit validation files, commit (trailer Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>), `git push origin model-v2-explore`, NO force.
+HARD GATES (never without user approval): push/history rewrite, Singh-lab/unpublished data, excluded exon-7 workbook,
+3'UP8 placement, author contact, new lab experiments, genome-scale compute. "opus" = opus 4.8. Codex via CLI
+(`codex exec -m gpt-5.6-{sol|terra|luna} ... -C /home/dashii/smt-isef`), MCP is down; use pid-exit monitors.
+Housekeeping: `claude auth login` needed before 2026-11-24..27.
+
+---
 ## ⏩ CONFERENCE POSTER — LIVE (2026-09-30)
 GOAL (user): get compute out. Keep HANDOFF current so /clear is always safe. Codex MCP still DOWN
 (CONNECTION_CLOSED) but the **CLI route WORKS** — see Codex route note below. sol-low rule stands.

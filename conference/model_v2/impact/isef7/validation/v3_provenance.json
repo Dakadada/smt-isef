@@ -1,0 +1,26 @@
+{
+  "constraints": "unmodified RNA:RNA proxy; no MOE or physiological ionic correction",
+  "inputs": {
+    "m1m5/mismatch_variants.tsv": "02567bd46091ab8478d9aa1401d69457b2c054d5de499a089d31333397b3d9ad",
+    "m1m5/results.json": "07ebdee5360eda36f3a357c15a53480ac998ca496d5177879a54a2de26836f93",
+    "m1m5/run_m1m5.py": "23d0c8ff063a931a3c4fa1d1be323c977466cfc9b138d03f2cb423e595051456",
+    "m1m5/sensitivity_grid.tsv": "9b0cc63da80bd21e61ccb1042d77badbd3d6a67c48dd7fd1238961559e724157",
+    "validation/validate_m1m5.py": "ebfca8f5fcd778747e3483bf0b93c6cbc7dbb90563cb23e2a00a8f98a9a30cbd"
+  },
+  "outputs": {
+    "v3_model_robustness.tsv": "a2a5096518e60e2706a17b4af062041d38f7c49eec30254735dc054bfbecbfac",
+    "v3_normalization.tsv": "f292b9ed31d055c66de1bf17c74608ec124735efdb2b8a9a4be0a8bd62ff3555",
+    "v3_position_pairs_and_loo.tsv": "11479db27c92748079f2928cf7c078205fb4a114330f62b4e89a4c4ef0487aa5",
+    "v3_reoptimization_geometry.tsv": "85fcbd3af7414506b93e874daa54d1b90fd424b56e2129a40d28135f46a4998c",
+    "v3_salt_command_probes.tsv": "60a8f92b474cf329a1d7b23a72ae966685dbb3fe01f2258f7071840dfb296e4e",
+    "v3_salt_diagnostic.tsv": "9a2f3a0aa653bf9fcb0c96a4e5987a87a49869f9766a3ce2d3f7bd9917358508",
+    "v3_single_edit_distributions.tsv": "15c12861b877474e5a47ce283e32f1dfaaae229a0c3ea55b9759f5cd2480482a"
+  },
+  "state": "EXPLORATORY_ADVERSARIAL_VALIDATION",
+  "tools": {
+    "RNAduplex": "RNAduplex 2.7.2",
+    "RNAeval": "RNAeval 2.7.2",
+    "ViennaRNA_python": "2.7.2",
+    "numpy": "1.26.4"
+  }
+}

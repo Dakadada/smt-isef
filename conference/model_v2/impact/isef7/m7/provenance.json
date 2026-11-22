@@ -1,0 +1,1638 @@
+{
+  "generated_utc": "2026-11-22T16:55:29.550062+00:00",
+  "state": "[candidate]",
+  "analysis": "bounded descriptive J3 site-gene to GTEx v10 gene-median TPM join",
+  "inputs": {
+    "conference/model_v2/data/external/gtex_v10/GTEx_Analysis_v10_RNASeQCv2.4.2_gene_median_tpm.gct.gz": {
+      "sha256": "b951fd32aae5cad48435026e07225860596a411a75efd0519e00f330b7a98294"
+    },
+    "conference/artifacts/item3_energy_variant_scores.tsv": {
+      "sha256": "7d2e7747e4e772afa06166575818a0dc5b17e5c92029a55e16c351454b0d0d8e"
+    },
+    "conference/artifacts/item3_energy_filtered_sweep.tsv": {
+      "sha256": "bd9e5ff71f0b1010e6eaf2563156f73b2641d073f6d7ec1f5fc61ce5097d2e2c"
+    },
+    "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/gate_report.json": {
+      "sha256": "f6f1f45e8d2c70fc83f9032ad7a9d17af21e29b5c9fcc61847b4998fb16921f9"
+    },
+    "j3_shards": [
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0000_of0256.parquet",
+        "sha256": "cbd5de72c84634d4266796d2bc18c846c1efc39d5a2cb80816aaf952b2e5f9ea",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0000_of0256.done",
+        "rows": 43317
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0001_of0256.parquet",
+        "sha256": "ccd3fe17d43615bbdce1c487cb95742937118a86c057327f345508cd2fe40b6f",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0001_of0256.done",
+        "rows": 43042
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0002_of0256.parquet",
+        "sha256": "5a6110b7b57a089d88fdc9f7da0574435aee8d2d34e5b7a9e44fc32b2550e71b",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0002_of0256.done",
+        "rows": 42824
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0003_of0256.parquet",
+        "sha256": "c8b0fe1902779b1dde6cd056956979db3603b42148fd60a60ddcb283d3caeab2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0003_of0256.done",
+        "rows": 43366
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0004_of0256.parquet",
+        "sha256": "552eb53fa01cfd07e925ac8c34b67037f16e2caf46535857feb2e50d2b00bee3",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0004_of0256.done",
+        "rows": 43289
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0005_of0256.parquet",
+        "sha256": "03528d591294864a0bdfbb01553fd75eec66dd3aaebd889ee230decbaf198c79",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0005_of0256.done",
+        "rows": 43238
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0006_of0256.parquet",
+        "sha256": "d8449c4afcb061cf954e6b82c127c485484172af283d9b5649f9ab21879e5a8a",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0006_of0256.done",
+        "rows": 43375
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0007_of0256.parquet",
+        "sha256": "1a5cf545e648256cbf64874e164fdc584f82f8c4ea60065e9ef0adb9ab6a72a9",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0007_of0256.done",
+        "rows": 42844
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0008_of0256.parquet",
+        "sha256": "66dd63504f5fd05a02acf3e88502b85d79906a764b1c6df2bcc88aab970a4131",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0008_of0256.done",
+        "rows": 42774
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0009_of0256.parquet",
+        "sha256": "2c1e047a4a0d5c6c6438b43bd52de5f39a66e54f8e8e3e1c92377c9b477b7bff",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0009_of0256.done",
+        "rows": 42895
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0010_of0256.parquet",
+        "sha256": "7ceb42d282dd8e5b2911ca249b675ef3c2cc2e8d5b7122aa8c12a10ed32b7e18",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0010_of0256.done",
+        "rows": 42982
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0011_of0256.parquet",
+        "sha256": "6171ff9bd68c6ae83b975b50d1c73c2a69f7ad44296b7ee2c43601c1dd1930cf",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0011_of0256.done",
+        "rows": 43134
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0012_of0256.parquet",
+        "sha256": "865074b90c92ab1fc202263a331b4f3a5160b604c641e915da3829cfd318d080",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0012_of0256.done",
+        "rows": 42793
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0013_of0256.parquet",
+        "sha256": "48f22e818cd81f63d6514908c0a1a33515fbe4c27a585e0fc40a76ae57756ecd",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0013_of0256.done",
+        "rows": 42725
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0014_of0256.parquet",
+        "sha256": "3a649bd91b7f3b0aade9c959142a5dfff39786bedc1630ef789aefcf4b44a56c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0014_of0256.done",
+        "rows": 42808
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0015_of0256.parquet",
+        "sha256": "8ba98960cc382a85b9bc3c851697180851076cba8d5282cb461b60243c88979d",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0015_of0256.done",
+        "rows": 43015
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0016_of0256.parquet",
+        "sha256": "d0a9c350b946eb3bacb430edf48850b4b1e3642909517a235f0540305fd112f2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0016_of0256.done",
+        "rows": 42862
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0017_of0256.parquet",
+        "sha256": "c2045a66d911fe8815c2c2efdaee7f56b0935b19dd099b95caae0874e2d4da96",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0017_of0256.done",
+        "rows": 43037
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0018_of0256.parquet",
+        "sha256": "1321d32f0aa5638cea121d4c7fd2fc080f01b87f61c3dc8845dd709b2799e2c4",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0018_of0256.done",
+        "rows": 43074
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0019_of0256.parquet",
+        "sha256": "a5146d1861f4b85b344fb48d1ef06ae973f0604f07447a7feb8244b45bd998e1",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0019_of0256.done",
+        "rows": 42955
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0020_of0256.parquet",
+        "sha256": "bad7495f5edf9beaee70b20ec29e47cbbb3efef2af211e3e186d8a2a56c71598",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0020_of0256.done",
+        "rows": 43167
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0021_of0256.parquet",
+        "sha256": "512f7a563c841e8df90a5182facaea2046087f98110e8b0bc6a18112415ad77a",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0021_of0256.done",
+        "rows": 42728
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0022_of0256.parquet",
+        "sha256": "9cff9c289da83cf64bec06dbe7efea6640c292f721651c288911cfd89c1e8376",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0022_of0256.done",
+        "rows": 43380
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0023_of0256.parquet",
+        "sha256": "1c74eb48c36987d47deead2d7a647d871f214e70e62e0ef6b8f9c96124a19715",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0023_of0256.done",
+        "rows": 42932
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0024_of0256.parquet",
+        "sha256": "16bfd5c58584586a9b3254b875602a3b0d3e63a165871c3e46b883631145f51b",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0024_of0256.done",
+        "rows": 42818
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0025_of0256.parquet",
+        "sha256": "03d971673fc52d3fc2c3d4e9732e36c66786532a6600a6e1992083ed6d68b389",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0025_of0256.done",
+        "rows": 43146
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0026_of0256.parquet",
+        "sha256": "bd724ee51ee8e936a950400d69c308bd901d21a5a76db80645a1ca77b6479000",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0026_of0256.done",
+        "rows": 42683
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0027_of0256.parquet",
+        "sha256": "11e8495355c869e1d82266d59b60228f121ba5a2ccab4aba4c89f063afda557a",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0027_of0256.done",
+        "rows": 43136
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0028_of0256.parquet",
+        "sha256": "881f08c85a03940cb442f1cf5d932e098f82c0dff89170e19be4ee6b08c9ea5c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0028_of0256.done",
+        "rows": 42753
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0029_of0256.parquet",
+        "sha256": "60de4cb9e964474cc5c5024b2111080e3c38f64037b00184ba49bb974107aa42",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0029_of0256.done",
+        "rows": 42826
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0030_of0256.parquet",
+        "sha256": "1c17ffbf3ac0dfdd563c5b907c5c126ebd806a3ac6c28fd3d2c3f8299d18a878",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0030_of0256.done",
+        "rows": 43031
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0031_of0256.parquet",
+        "sha256": "6f13c40be734b65a102e0b76af65c57bcdbb05da5908e37fa5819383678d00bc",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0031_of0256.done",
+        "rows": 43015
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0032_of0256.parquet",
+        "sha256": "8e9fe0cad81a8c585528ee5f287053985d3b35f687502b47c385f9226567a490",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0032_of0256.done",
+        "rows": 42913
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0033_of0256.parquet",
+        "sha256": "1c36d167ecd578632ce7c5d638b51c97852917b5498a37a799aa8b255647d4c2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0033_of0256.done",
+        "rows": 43327
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0034_of0256.parquet",
+        "sha256": "f3a1066fc70b9d4e9e27a788443e91b41d788335acfd48d0bc7868f5b9ef5b52",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0034_of0256.done",
+        "rows": 42971
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0035_of0256.parquet",
+        "sha256": "1a8bce77b8da946b4066820365082b1018a8998f39092f86ee41cf1dbea3a6e2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0035_of0256.done",
+        "rows": 43087
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0036_of0256.parquet",
+        "sha256": "51be3a442a4b810c58144a96e703d065508e171f1d265264cd9c592b3b723795",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0036_of0256.done",
+        "rows": 42745
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0037_of0256.parquet",
+        "sha256": "a60a6bf961e4fc625c8827db095e70a3aecfffc000d9b831ecb7d6016a926080",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0037_of0256.done",
+        "rows": 42749
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0038_of0256.parquet",
+        "sha256": "38ba2c21cfb48d12ead80c53ef1923ed66b982e9b40c9898c21bea444f9c48fd",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0038_of0256.done",
+        "rows": 42984
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0039_of0256.parquet",
+        "sha256": "f5d0cb7561da00a767ad43b22755b40315bfea66b217f2be656d799d3067fd2f",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0039_of0256.done",
+        "rows": 42985
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0040_of0256.parquet",
+        "sha256": "185cea7847dfe7113bf3f4512fb57b41084a062c0bad4b38bbb5e628dde5f7d6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0040_of0256.done",
+        "rows": 43289
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0041_of0256.parquet",
+        "sha256": "af9ae430742396d3f2337fcf49a8875f5bf740536b42df13a30816cdb451f68c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0041_of0256.done",
+        "rows": 43169
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0042_of0256.parquet",
+        "sha256": "5bcca2b5347ac3a791cd2214629a3a045777f4ab633cd641cb361f70bd4941fa",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0042_of0256.done",
+        "rows": 42992
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0043_of0256.parquet",
+        "sha256": "b43d01069908eae35866a7fccc74d973dcaf5ae97d02774051b29d6a15774e41",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0043_of0256.done",
+        "rows": 43104
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0044_of0256.parquet",
+        "sha256": "55dd83b997d9e8b0fc02c41161dfc590defa0122f17da3c880d697c837b7b8e6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0044_of0256.done",
+        "rows": 43295
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0045_of0256.parquet",
+        "sha256": "62d8f14eca2625ee583d64bd37be333c3d8946777376b5c3ea40cc3ee0d08ba3",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0045_of0256.done",
+        "rows": 42868
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0046_of0256.parquet",
+        "sha256": "48517bd07800ebecc4b056b4a74aaea2fe85826b6a234d86c0258feab1fd0aa4",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0046_of0256.done",
+        "rows": 42934
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0047_of0256.parquet",
+        "sha256": "e67269417a8c7f857999009d0d1a7b31375d4e4736a5da2d446812d7557a1965",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0047_of0256.done",
+        "rows": 43044
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0048_of0256.parquet",
+        "sha256": "bd0d01fd97b1fbe0ce1cd01112350a4d291381d90eccdd93f8aad06555f42fbe",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0048_of0256.done",
+        "rows": 42985
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0049_of0256.parquet",
+        "sha256": "a981d4efa24d208bd52a37db2614aa7e7b3e235a5566c01170ecf80e11c5f04f",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0049_of0256.done",
+        "rows": 42836
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0050_of0256.parquet",
+        "sha256": "76d6d8dcc060c8047f955b26b33a706f494ff6c2fc75a4c3916750b24e76a4fa",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0050_of0256.done",
+        "rows": 42973
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0051_of0256.parquet",
+        "sha256": "20eda934f97d918488ccf269011483684d144fa42cffd98245548112480f1e02",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0051_of0256.done",
+        "rows": 43113
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0052_of0256.parquet",
+        "sha256": "191845374e04e1df02ab0ced3088508287bc9f129e9f41f3ce7f6df5b38387e0",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0052_of0256.done",
+        "rows": 42805
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0053_of0256.parquet",
+        "sha256": "0f754ad72f64ee9a53667ee1434d0b84d21851ef945130b66543c62d8fe12be9",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0053_of0256.done",
+        "rows": 42797
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0054_of0256.parquet",
+        "sha256": "1c434fd266cb7080dbffa9e65d4c9967a322f676e6653f53205884c1a6bdabb9",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0054_of0256.done",
+        "rows": 43250
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0055_of0256.parquet",
+        "sha256": "0e12ec8ebcfeb707e00ddb37775e0c9d1948279f949c49daf21140ea649f4ed8",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0055_of0256.done",
+        "rows": 42909
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0056_of0256.parquet",
+        "sha256": "d2594fded07604716400ac311c0954d30a4d5ac71ac31243b15dd0a5f11e80f6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0056_of0256.done",
+        "rows": 42725
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0057_of0256.parquet",
+        "sha256": "e6ee1dbf17b6db95644e5cd1bbf2ea3b2c8bef783bae9a4c0db6e4ea64a187f1",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0057_of0256.done",
+        "rows": 42733
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0058_of0256.parquet",
+        "sha256": "47b93cc5181d737e8a243c8760a7647f289edfe0f26961e96083018a1482cf1b",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0058_of0256.done",
+        "rows": 42641
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0059_of0256.parquet",
+        "sha256": "17fd483e594b29200799ba36c5a9386524c5c563f64f40754f2ce16a4cc6ff16",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0059_of0256.done",
+        "rows": 43041
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0060_of0256.parquet",
+        "sha256": "339fd382ce435101c2ea3502d97d03fdea4e17ce54c734de77722fa9a65436de",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0060_of0256.done",
+        "rows": 43002
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0061_of0256.parquet",
+        "sha256": "051f4d7ff908c2cf33d449491750cf1ed7a922665a5114aa3e87682fc93a4df3",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0061_of0256.done",
+        "rows": 42631
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0062_of0256.parquet",
+        "sha256": "41e26adf0eeefb3dc19fc54637e5173dcd8db062994f200933cff359bf335f2e",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0062_of0256.done",
+        "rows": 42906
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0063_of0256.parquet",
+        "sha256": "f2276425484c106cbd7cd25d7b8bb072e41225c250739d68bbccc5a7901ad7e2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0063_of0256.done",
+        "rows": 43394
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0064_of0256.parquet",
+        "sha256": "ff998ccd26ba8687771bbc6d053ce386959bfa55c7398d1dbff002c46eabdab6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0064_of0256.done",
+        "rows": 42984
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0065_of0256.parquet",
+        "sha256": "fb572a9403370f3c0734e86d24f26250532bc1db3b3c76a7c50292d73c8cdad3",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0065_of0256.done",
+        "rows": 42990
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0066_of0256.parquet",
+        "sha256": "bdf64cb3b2e1e5fb9982adc44409218d98ef8c0d3e4a30673d14365619ca8b17",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0066_of0256.done",
+        "rows": 43018
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0067_of0256.parquet",
+        "sha256": "09d17c561b14275669e149bc7177dba927c6757846793af2f3fe2860ef62ed9b",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0067_of0256.done",
+        "rows": 43196
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0068_of0256.parquet",
+        "sha256": "b8d78ac00debecee1a90625b8b0ac68ff8e57f7b3d8a22cc128645c898a23af6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0068_of0256.done",
+        "rows": 42923
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0069_of0256.parquet",
+        "sha256": "ec00532f5b54d9fa05f95b9638896ac7610c5a0256c19b38e6cb1e8de47f6741",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0069_of0256.done",
+        "rows": 43071
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0070_of0256.parquet",
+        "sha256": "1eb11fd1649e2afd5fdf39eec7270241fcdcb50464171d6dbe3af0002e5a2c40",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0070_of0256.done",
+        "rows": 42709
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0071_of0256.parquet",
+        "sha256": "f0dffc5c3afac98ad860151f7cc1cc26f31d20e6ea7d4588c017a8d5854d8280",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0071_of0256.done",
+        "rows": 42888
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0072_of0256.parquet",
+        "sha256": "1e8623cb0bef4f30578a08e9f79191439008d9c7d4b91bb044984f4d8e5c35c0",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0072_of0256.done",
+        "rows": 42770
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0073_of0256.parquet",
+        "sha256": "95d73b8ef59f8bb8466c299bdfa3c7dc4066bfd75a98044afe9ef32412cdf514",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0073_of0256.done",
+        "rows": 42599
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0074_of0256.parquet",
+        "sha256": "1d47642bed7a2aa60398a716294bffa8215b73aa632467c5654f66e225b5a6b4",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0074_of0256.done",
+        "rows": 42981
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0075_of0256.parquet",
+        "sha256": "e8f2261a165c1e4fd83e88eabc6d10eb79a7648bba0a2ebbcd75674069fa4ff9",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0075_of0256.done",
+        "rows": 43295
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0076_of0256.parquet",
+        "sha256": "1028bc863bd51f7184b2b1c01aacb94d86fc8e757ccb26ca0865943a61bbb572",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0076_of0256.done",
+        "rows": 42987
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0077_of0256.parquet",
+        "sha256": "676be731bef97f95e1ea208bedf82f026d02ee05800cfcd142c36dc4da1152e7",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0077_of0256.done",
+        "rows": 43075
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0078_of0256.parquet",
+        "sha256": "4c1d5196629de918aa5108e0664ef9e51f1242b3b316c00a3e77267ff13cb5f4",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0078_of0256.done",
+        "rows": 42791
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0079_of0256.parquet",
+        "sha256": "c0ce4cd4b74e08cb50c8db18f099537dc25512b07b0c12d84fc52698eeff2750",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0079_of0256.done",
+        "rows": 42851
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0080_of0256.parquet",
+        "sha256": "ee758f02de72e30ee87c36e9fb5840f658c35754556eaf325dd51a0190c8c7a6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0080_of0256.done",
+        "rows": 43001
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0081_of0256.parquet",
+        "sha256": "246cdd3fdb1b10f864b6d970b134a08b26492781e955759c3142ef004134e3db",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0081_of0256.done",
+        "rows": 42964
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0082_of0256.parquet",
+        "sha256": "5f09f49a0f6b6240f4a8248ee9d6e319edbb51d688572f9b1bc7721be194e1d1",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0082_of0256.done",
+        "rows": 43437
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0083_of0256.parquet",
+        "sha256": "7659c2424ac0016360888a4344715a08c69052d92a1182d4b59e66a346038442",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0083_of0256.done",
+        "rows": 42823
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0084_of0256.parquet",
+        "sha256": "413c22d8992fb1eda385fca2e058d10d317b126bfb2f1fd46ed696706ccc04cc",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0084_of0256.done",
+        "rows": 43155
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0085_of0256.parquet",
+        "sha256": "efee09bc3a7c9aed4c71b8ee5f4fd1b5eeb0fa0f40316a20e8e6e4de8e502e65",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0085_of0256.done",
+        "rows": 43169
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0086_of0256.parquet",
+        "sha256": "b2501758ad6604e13c6601061203d57d93fb0cfec50c4543f2f3b50efd9266a6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0086_of0256.done",
+        "rows": 43049
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0087_of0256.parquet",
+        "sha256": "9e5dbda87689832c1acbddeacb1ae7d13eb2000133b1c0d0e032156ef1949b76",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0087_of0256.done",
+        "rows": 43245
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0088_of0256.parquet",
+        "sha256": "fc5c9ed9cd87fb8e9c78702d54fc8b3631d874b90b89cd503954457f38279b9e",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0088_of0256.done",
+        "rows": 42954
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0089_of0256.parquet",
+        "sha256": "605c24fb4835e74d848a9204137cac93f54a83ab02b35a6f6769040b7e938238",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0089_of0256.done",
+        "rows": 42975
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0090_of0256.parquet",
+        "sha256": "1d6efc12e7b3f1132a221509bbc1039ba513ab467c221bf0db65725b4fd5c0b3",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0090_of0256.done",
+        "rows": 42905
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0091_of0256.parquet",
+        "sha256": "39e449d422155e574be6cd75304838fc3a24ad4470147bf36791fe9dcc36f113",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0091_of0256.done",
+        "rows": 43105
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0092_of0256.parquet",
+        "sha256": "c799d4e4b6a9e67475cc0ea04e852f0434dcdb5f5ea2422f76e8cdfafb4e471a",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0092_of0256.done",
+        "rows": 43295
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0093_of0256.parquet",
+        "sha256": "e92a1eb5ab0c09a9271077f9b4253359673cec4d4e08949407987881b59d17fe",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0093_of0256.done",
+        "rows": 43226
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0094_of0256.parquet",
+        "sha256": "6cd9538fc9a94f58aa443dc9dd4d0ac6494162357271d77da8134093c65ea211",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0094_of0256.done",
+        "rows": 43150
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0095_of0256.parquet",
+        "sha256": "15a25fd81da5993387699ce77364c1806889d0ce3fc3ecac1aeed665c74be7a5",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0095_of0256.done",
+        "rows": 43159
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0096_of0256.parquet",
+        "sha256": "7476e67d19d90e2da83f0c840fe3f554eebf5bed5db69e000bfafd7b1c8d49f1",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0096_of0256.done",
+        "rows": 42793
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0097_of0256.parquet",
+        "sha256": "1979ff5dd0e39d88e2b40747f501720cff8203fae2a4afd1bfe9f1ace4edc2c6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0097_of0256.done",
+        "rows": 42919
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0098_of0256.parquet",
+        "sha256": "c08c8b5ec08414b7a596d47513545b717a0636eb68636ce472e2494c7c21bb31",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0098_of0256.done",
+        "rows": 42920
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0099_of0256.parquet",
+        "sha256": "2b3c88b934fd24185704057d173fc7bb9b55862733098d6b9801bbbd42d1d7e2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0099_of0256.done",
+        "rows": 42922
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0100_of0256.parquet",
+        "sha256": "6a07e37a9f80670ec167e02fe22a0b6aa6203af472fd88b01c8e9d5a91a6055c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0100_of0256.done",
+        "rows": 43268
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0101_of0256.parquet",
+        "sha256": "ad63828a9775a1c50072a186ceaa1944e48e7c6a4991bd9c098597a3aa804305",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0101_of0256.done",
+        "rows": 43018
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0102_of0256.parquet",
+        "sha256": "e88f59ab40170716bb9d9445911d66cc67352215288e2d1984afc86f4918f697",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0102_of0256.done",
+        "rows": 43178
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0103_of0256.parquet",
+        "sha256": "5dd390b543b80d8b97a847741fb91d9ff4480bb6f3a1e521da48a22a03e09177",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0103_of0256.done",
+        "rows": 43142
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0104_of0256.parquet",
+        "sha256": "0d75148ffa3f253250d19ee7002550355c1e4832325a5092583d48e58367090f",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0104_of0256.done",
+        "rows": 43106
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0105_of0256.parquet",
+        "sha256": "fc6cc0fc47be209f37e1e883aee13fbff9b09955390604146c1fa443de7e154d",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0105_of0256.done",
+        "rows": 43028
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0106_of0256.parquet",
+        "sha256": "5e103271e60ddb02b1aca5244943f771dc6eb02e2082426585cf6dc71410c234",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0106_of0256.done",
+        "rows": 42783
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0107_of0256.parquet",
+        "sha256": "7f1cf31a1e13be5aea22a5be191bebb865f31b0c2ce788dbe08fd2787d4d0a98",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0107_of0256.done",
+        "rows": 42814
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0108_of0256.parquet",
+        "sha256": "a820607431afe19196eb1f0182a4deb57a09da2df1092fd957b97ecded33a9d0",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0108_of0256.done",
+        "rows": 42984
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0109_of0256.parquet",
+        "sha256": "a1c04e2470cf29840b81f3a8a95d8077868198532d4cf0215c42031bc26b1641",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0109_of0256.done",
+        "rows": 42921
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0110_of0256.parquet",
+        "sha256": "b4c8142b24ba9de1fb471d6cdf3848bef9f43d0c3d4cb43caabf5712d195c374",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0110_of0256.done",
+        "rows": 43205
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0111_of0256.parquet",
+        "sha256": "5439e88997fdd95558d05f5190c1d9ccce107e9726f8a6e178935155b4866621",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0111_of0256.done",
+        "rows": 42482
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0112_of0256.parquet",
+        "sha256": "797344fd6f10f56778f068a56c5c1662e24d22ad06ec2a045c9825d371724a98",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0112_of0256.done",
+        "rows": 43009
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0113_of0256.parquet",
+        "sha256": "af8a37446f585ce482b4101bf8009419cdcf5357416a7a135f073d8d8e2bdf0a",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0113_of0256.done",
+        "rows": 42848
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0114_of0256.parquet",
+        "sha256": "9e036364c41e54ddfa92bdf35de1723eed4c8773fdd0c9da453e459618d34483",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0114_of0256.done",
+        "rows": 42913
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0115_of0256.parquet",
+        "sha256": "749a013d540926cfc9ac430515edff49ec2a5ef9d42b712e672b16a0c05afe32",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0115_of0256.done",
+        "rows": 43004
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0116_of0256.parquet",
+        "sha256": "c8c73e851b263a7c46f5994a1118e0d07f624dc481083a0cb1e0d467927d4b97",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0116_of0256.done",
+        "rows": 43125
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0117_of0256.parquet",
+        "sha256": "fbefff3693d11c5ae61b86c21991c57826a38813ce9d1aaab8e85db385526ac3",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0117_of0256.done",
+        "rows": 43173
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0118_of0256.parquet",
+        "sha256": "11d627af3abfd38deca9539b9be1c261a4995dbdfee86a616206dbb67178bcba",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0118_of0256.done",
+        "rows": 42633
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0119_of0256.parquet",
+        "sha256": "fce7ba51566ea24d82e0249a6e3be2fd5c15f5b22ad7d10c017f4cd09323a581",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0119_of0256.done",
+        "rows": 42909
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0120_of0256.parquet",
+        "sha256": "11b7571b81f1044cd37afa76db4def47d673fe89480cce6dbd824fda9388cc7d",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0120_of0256.done",
+        "rows": 42969
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0121_of0256.parquet",
+        "sha256": "8e35e80bfac883cf582435a2ad482fde3666ca1f570ebb1f91a1037420ea2573",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0121_of0256.done",
+        "rows": 43207
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0122_of0256.parquet",
+        "sha256": "49766df8caf2fc773d8fe4db71bf3b5adf0d4178053f18e815ee2505de432863",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0122_of0256.done",
+        "rows": 42672
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0123_of0256.parquet",
+        "sha256": "f12681458f1b2cdf2fd2452cf08c8bf7ff5df3c54fa0d4782e19bcd5bc071c8c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0123_of0256.done",
+        "rows": 43089
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0124_of0256.parquet",
+        "sha256": "8ba1c87c7157fd36e453a9a670630989d04111596e1ec66b938ecdb22167fbe8",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0124_of0256.done",
+        "rows": 43135
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0125_of0256.parquet",
+        "sha256": "abaac3f3f3ecd54fe2553500805814facdc13c8fff2f2030b6fb3c30da90cca0",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0125_of0256.done",
+        "rows": 42874
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0126_of0256.parquet",
+        "sha256": "be5e433fa8f32264873c94a9e4f4bd3d1fa532e3b9dc19e866d381bf5aa98dc7",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0126_of0256.done",
+        "rows": 42588
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0127_of0256.parquet",
+        "sha256": "f1b06690f7899e7cce9657d9331fe38593cc84e6e564ca6d13dffb913c95e20c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0127_of0256.done",
+        "rows": 42856
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0128_of0256.parquet",
+        "sha256": "ade5489dbc8ffb2a336929422497e0379395b562e1847ecf59f905083df08ce4",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0128_of0256.done",
+        "rows": 43147
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0129_of0256.parquet",
+        "sha256": "3b532bc4f1fa85a7bad669fa967ca9afc50e4aaf58a4e108ab6e31b026a92cf9",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0129_of0256.done",
+        "rows": 42885
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0130_of0256.parquet",
+        "sha256": "de5df0d4a29c52d668556e87fc437359edcfc7a38e5a37fada4e995120534914",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0130_of0256.done",
+        "rows": 42982
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0131_of0256.parquet",
+        "sha256": "1e1d381640af41b86f06d50b7ee9cc062530770e56672d44c863eb15c359820c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0131_of0256.done",
+        "rows": 43050
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0132_of0256.parquet",
+        "sha256": "d5384946d1365bc7d4f8a8b40c7769e21b436301d4b7d44def6cab08eb941fd5",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0132_of0256.done",
+        "rows": 42771
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0133_of0256.parquet",
+        "sha256": "e4678aebb1d1e999f434d359baf6ee91da2d5f92e5b85be26567dde3e48a4842",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0133_of0256.done",
+        "rows": 43180
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0134_of0256.parquet",
+        "sha256": "4bf0d86d23204c6bb2c4b885f540bbda0c7993cefa28766a3f8d9aadf6082c26",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0134_of0256.done",
+        "rows": 42458
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0135_of0256.parquet",
+        "sha256": "fc6d0768e59de3a0ebf096bb60a32915ac7c13690274049804fdb06193cbe7d2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0135_of0256.done",
+        "rows": 43131
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0136_of0256.parquet",
+        "sha256": "23d9e0c982f8c73b536b8deea388470e59962afb02d219f0f9428037471c3147",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0136_of0256.done",
+        "rows": 42960
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0137_of0256.parquet",
+        "sha256": "2fd82ebaef8b4a9dd6aac037682d904c04e03a02a31a2238cd6f1a04dba4d554",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0137_of0256.done",
+        "rows": 43003
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0138_of0256.parquet",
+        "sha256": "bd046d3390491e30ec158265a786e4412733dd716c51beb3c0a1811c6864a37b",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0138_of0256.done",
+        "rows": 42735
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0139_of0256.parquet",
+        "sha256": "92f0ae6bf38a0c45cdce55f97be521b6aee3cd9824582a877b07db76aaaad157",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0139_of0256.done",
+        "rows": 42988
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0140_of0256.parquet",
+        "sha256": "36dc0e64e1e0fa230b779fb5f3fe7404ee296db0ef7cd2f098a7e05d29234289",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0140_of0256.done",
+        "rows": 43517
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0141_of0256.parquet",
+        "sha256": "40227efc39b3c055fc5e91b640b347f0793fa4af68e6a51b81116d2ddeeed394",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0141_of0256.done",
+        "rows": 42572
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0142_of0256.parquet",
+        "sha256": "8f7f4af2e08c697d7a6d32f45cea31a02d781be2acece0d5d3a433d3a774d208",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0142_of0256.done",
+        "rows": 43116
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0143_of0256.parquet",
+        "sha256": "bc9527d4ef471d370806b2adb22a74ab5388a676e7202bba0bee8153dff38e2a",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0143_of0256.done",
+        "rows": 42982
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0144_of0256.parquet",
+        "sha256": "6ae27296247ecbae1b8a78d8084afeeb1fc35e2201beb72c88d07427a143750f",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0144_of0256.done",
+        "rows": 42674
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0145_of0256.parquet",
+        "sha256": "8f8baf1dcf983da62d5246a503efab118383eeaadf7734d520945936f16d7089",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0145_of0256.done",
+        "rows": 42855
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0146_of0256.parquet",
+        "sha256": "7ffc707375281cc99b67e37ca684db903d5372b49382c972d4b65e82071a415e",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0146_of0256.done",
+        "rows": 42934
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0147_of0256.parquet",
+        "sha256": "2d9756e3e3803509cdaa2d24d1ea2f929f710d7bd06acac6c001ef190ec01ecb",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0147_of0256.done",
+        "rows": 42953
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0148_of0256.parquet",
+        "sha256": "cc9eaecc30da6aaa84df55de7ff814149d5e9269d92f5adfb7afe5e4e38c6565",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0148_of0256.done",
+        "rows": 43299
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0149_of0256.parquet",
+        "sha256": "d3f83611d3d83757102ce2fb85e68b46d0058467367bb4bb4f716d396d41add3",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0149_of0256.done",
+        "rows": 42956
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0150_of0256.parquet",
+        "sha256": "417b23ad65d44f0e4a747d84e91ac99f5226f616965b8a9152e463559bd64ad0",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0150_of0256.done",
+        "rows": 43030
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0151_of0256.parquet",
+        "sha256": "0da560403ef9db13343d402e15dc9778ba44940d753e2bebeeaee87819a49927",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0151_of0256.done",
+        "rows": 42814
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0152_of0256.parquet",
+        "sha256": "addf8cd78bebd7882581767883e5ca736a25f0a81dca1bfd0ce932c6f2bfa08a",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0152_of0256.done",
+        "rows": 43118
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0153_of0256.parquet",
+        "sha256": "fd3d5c44c9f51d2bedbdff8286b06682d7f7a129c96fc925f4bea93b098ff39e",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0153_of0256.done",
+        "rows": 42555
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0154_of0256.parquet",
+        "sha256": "01cb314d63b262f6521f0b12ba584eeb5de64c34cbf2547b9a9c6e3ab75e6165",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0154_of0256.done",
+        "rows": 42587
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0155_of0256.parquet",
+        "sha256": "5088040c9582c95a2de858a61404327658a99c3f2c245cad9e094eb79f065245",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0155_of0256.done",
+        "rows": 42826
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0156_of0256.parquet",
+        "sha256": "af622507afce1583c71ea0b92bf0f7d8c3ccf728fee2aa388f441441cb9ffdc5",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0156_of0256.done",
+        "rows": 42585
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0157_of0256.parquet",
+        "sha256": "e1a980d36c1cdc866ba1ade66c80a34337dd5238295c7836d078a324c3c88e22",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0157_of0256.done",
+        "rows": 43039
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0158_of0256.parquet",
+        "sha256": "36818f97f09bb3a97c5ab8e80c667aa7b9324a89d39c03a7efc64554f585fc56",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0158_of0256.done",
+        "rows": 42766
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0159_of0256.parquet",
+        "sha256": "a42a675fd128f239442e5df0d6fddd417efcceb1b1428f96b256d7bd922d83c6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0159_of0256.done",
+        "rows": 42801
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0160_of0256.parquet",
+        "sha256": "4f6c181c8efe67a01f6dfcb2e6427c53ae8e462f8ea3580907adde164100fa2e",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0160_of0256.done",
+        "rows": 43143
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0161_of0256.parquet",
+        "sha256": "2d2c763c7ec861e137feb28c95d99479ca346cf700d25d76a61afffb71929c8f",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0161_of0256.done",
+        "rows": 42922
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0162_of0256.parquet",
+        "sha256": "4b0adc9b1a4c542c39eaef01de795b9bed2fb6fe53dee452efef5a17ee540022",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0162_of0256.done",
+        "rows": 43045
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0163_of0256.parquet",
+        "sha256": "68f5d864d37eb8e2f888c2689788dfcc0a1d407029d2511f55c33e35060d5abb",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0163_of0256.done",
+        "rows": 42774
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0164_of0256.parquet",
+        "sha256": "87cb70c6a8a2a13a295a7fb92ecb50fca19a6e40c2f17889b66f8dee1fdb83fd",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0164_of0256.done",
+        "rows": 42730
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0165_of0256.parquet",
+        "sha256": "cf0615a629eaacee78c15bf545de64e388037c09061e603919e6168edcdd5019",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0165_of0256.done",
+        "rows": 43108
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0166_of0256.parquet",
+        "sha256": "8367347c9a5c35e7dc51725549d1c83bb72fdbe9d879eabde44da70fb0a24622",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0166_of0256.done",
+        "rows": 42989
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0167_of0256.parquet",
+        "sha256": "da087ecd934119df48a73947e4552c39357862b2dcc3e452dbfac1f53e83d430",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0167_of0256.done",
+        "rows": 42981
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0168_of0256.parquet",
+        "sha256": "c06b5bc259efa3fcb32193cac73f108e040144917855dcb0d1855a9b3e13afd6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0168_of0256.done",
+        "rows": 42827
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0169_of0256.parquet",
+        "sha256": "b4daab5608c803223cd32d930cd24470480b294102d2575d9e23e949df479d0c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0169_of0256.done",
+        "rows": 43594
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0170_of0256.parquet",
+        "sha256": "9c35e9595dfc5343753d99746173c1ad76c0cf5a66b7c6cdc1121e6569d8bdd8",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0170_of0256.done",
+        "rows": 43189
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0171_of0256.parquet",
+        "sha256": "7320e6ebe9c305fde1f12cdab643730d0b86e1a4e022a712d7682bf80177a446",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0171_of0256.done",
+        "rows": 42631
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0172_of0256.parquet",
+        "sha256": "eda8452b0030703c446036ac01d17b8b926a7e69383c431abbdb3e1df3c525c3",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0172_of0256.done",
+        "rows": 43398
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0173_of0256.parquet",
+        "sha256": "0e7e3b2882f92b8c11fb9d4926ad4a4531f7bd735a18ccb39d22c1dcd48e96cc",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0173_of0256.done",
+        "rows": 43042
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0174_of0256.parquet",
+        "sha256": "a515f52ca88106ed361f2b734b0cdd6ab0d7603cacd1c52c41854386e7731646",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0174_of0256.done",
+        "rows": 43327
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0175_of0256.parquet",
+        "sha256": "c4ceb621bc2c1c8a84d7cf2e1f77671bac66c1ef036e717ca5274fe7360e45c4",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0175_of0256.done",
+        "rows": 42817
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0176_of0256.parquet",
+        "sha256": "2f4ba717211314c392c315b6dcb7fe56f4dcd8a5eb2dd2562887ba1d05c9607c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0176_of0256.done",
+        "rows": 42787
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0177_of0256.parquet",
+        "sha256": "253f6b8f5e1b879d6aceb92323ea13db824373268ea05ccd6fb470ff83eea688",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0177_of0256.done",
+        "rows": 43100
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0178_of0256.parquet",
+        "sha256": "2c8024f7be81d4b7562990a323d92317ad4e0349c7b5cb62a00abdf4c3dfa8e0",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0178_of0256.done",
+        "rows": 42859
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0179_of0256.parquet",
+        "sha256": "97174ac2cb8e17fc1ddf86257ef2ad7a30cbfc41b289205bcb8ee0c1855b7a6d",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0179_of0256.done",
+        "rows": 43171
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0180_of0256.parquet",
+        "sha256": "769f530c8595c2184319301e873c243d2e22b3299219d9d3f22bd75655eec624",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0180_of0256.done",
+        "rows": 42665
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0181_of0256.parquet",
+        "sha256": "0a6ee94de5aea8574422398f3486619c52b96211d4fb354f4f1178d8c394a219",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0181_of0256.done",
+        "rows": 43215
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0182_of0256.parquet",
+        "sha256": "03de677b4b0f8bab265d4e7737beece04c3b26059371028a1762a1603696b53f",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0182_of0256.done",
+        "rows": 43043
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0183_of0256.parquet",
+        "sha256": "5a7975302cf9938cb618baccdb20fead1d3cd98f6bc34607a7ef9bf41ca26330",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0183_of0256.done",
+        "rows": 42781
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0184_of0256.parquet",
+        "sha256": "9b4aa2464ba3ee8093d52bf09ae5e01425b9923f22863e7ff435d141f770f2ee",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0184_of0256.done",
+        "rows": 43072
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0185_of0256.parquet",
+        "sha256": "da1bab5fb97052e3d8f5a02e3a1a86872a2f7b85633390ec9639e74ce02f945e",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0185_of0256.done",
+        "rows": 43000
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0186_of0256.parquet",
+        "sha256": "d262e3b156f36ffa1e85b9921b1e69d1082c5a331f481a9b50b7d05c5929a3f7",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0186_of0256.done",
+        "rows": 43013
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0187_of0256.parquet",
+        "sha256": "a8682be79c91840d7360d0b503d99a44e45644affff54a3f8eda8638ba9e5293",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0187_of0256.done",
+        "rows": 42764
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0188_of0256.parquet",
+        "sha256": "a8312f520c616d79951e8a33f1c4740b92ed6bc9f74db4dc830fa6692a72d33d",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0188_of0256.done",
+        "rows": 43217
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0189_of0256.parquet",
+        "sha256": "1ef0541d501df570a82f789e6b6a0a2e0afb61c1bde24aea6e2a6268ec903b5c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0189_of0256.done",
+        "rows": 43109
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0190_of0256.parquet",
+        "sha256": "a66415438bcfad603420b9a77968d4ccb9602f9134a98d6f2debccc35c6d6bdc",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0190_of0256.done",
+        "rows": 43049
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0191_of0256.parquet",
+        "sha256": "ab39ac96f7d87682f20e736f046833e1f558bb26aaaa0cce0a615788f1e943ec",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0191_of0256.done",
+        "rows": 43185
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0192_of0256.parquet",
+        "sha256": "d58e49072c2038df0d9292adbc9186b5c688ce0632774cb7d802e1e3b1dc7522",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0192_of0256.done",
+        "rows": 43111
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0193_of0256.parquet",
+        "sha256": "00cf6927849f30b879fe1da2bbf9ce9e76574b5eeff648b710044846173a41c2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0193_of0256.done",
+        "rows": 43019
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0194_of0256.parquet",
+        "sha256": "357a2a30775699c0530e795644fa974b3e42e9266e57828e50c1f63aa19400d5",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0194_of0256.done",
+        "rows": 42857
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0195_of0256.parquet",
+        "sha256": "5fa0a30f62f4669d6c79573df05fdad13ef639e2bf8ab5e8d00d8ee0a5d7a8c8",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0195_of0256.done",
+        "rows": 42986
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0196_of0256.parquet",
+        "sha256": "77188c8e0d76706b959f0201c6d4b86c1ed48eb435d352d7f1f7ac270ed1ce47",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0196_of0256.done",
+        "rows": 43053
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0197_of0256.parquet",
+        "sha256": "3c080177c7985f94290f1a4ff121f9da77a942991007b00727948fb3a88a2101",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0197_of0256.done",
+        "rows": 43200
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0198_of0256.parquet",
+        "sha256": "a5b79e83059f8ea46305255cb7c650d04fa92936ace88bb53dba36a92edf5801",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0198_of0256.done",
+        "rows": 42858
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0199_of0256.parquet",
+        "sha256": "7ebc7738e1295517ab88675a3c92e3147919d08c91b24f3236f0868877854cf7",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0199_of0256.done",
+        "rows": 42743
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0200_of0256.parquet",
+        "sha256": "9f14012db276c5d84b2131984742a9be8b6e00f056e2594e25761fb576809360",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0200_of0256.done",
+        "rows": 42699
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0201_of0256.parquet",
+        "sha256": "43a3f3b14e6a50b86fa33ee96c79962956cab9296f6841b051106cdfb1ac0878",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0201_of0256.done",
+        "rows": 43138
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0202_of0256.parquet",
+        "sha256": "882ef51f1403df30173244bde091df279545073d835f9995465b830bd132d574",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0202_of0256.done",
+        "rows": 42767
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0203_of0256.parquet",
+        "sha256": "b5461b1a7fa415118febe06a508afd1e84cf57a246b1339403056c152ed9ed8c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0203_of0256.done",
+        "rows": 43182
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0204_of0256.parquet",
+        "sha256": "fb5270f7d581f774b18d6af640fc6ce3a60791debe46d0088f9ba33cc922f5e2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0204_of0256.done",
+        "rows": 42921
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0205_of0256.parquet",
+        "sha256": "1b5e5d24b56d8da73eb01021801b172a55f30678a4d0f99705c5dee09dd03b05",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0205_of0256.done",
+        "rows": 42666
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0206_of0256.parquet",
+        "sha256": "0eb150929f6cd7cc59f1044ea086d3824cffe9fb64310c940fc443661feee722",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0206_of0256.done",
+        "rows": 42593
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0207_of0256.parquet",
+        "sha256": "887c1f78cc242688af625f2cbe71a03904db3cc566be61cddaa03a146181f560",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0207_of0256.done",
+        "rows": 43283
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0208_of0256.parquet",
+        "sha256": "7e2c593bd9c8b895b2fef391769db3f13fae0750918bd861d9f428ccfcd07cf9",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0208_of0256.done",
+        "rows": 42789
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0209_of0256.parquet",
+        "sha256": "71414b1bb9bab0913ebbc451d09e1726d58576146437e2b913fa2482e6b8e2bd",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0209_of0256.done",
+        "rows": 42752
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0210_of0256.parquet",
+        "sha256": "af7796359be3b64e540b55f4e29dafb27c5b67daf3717c1ebd3845f52ed9b35f",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0210_of0256.done",
+        "rows": 42999
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0211_of0256.parquet",
+        "sha256": "d47d9a25df5abad8b7968a51a9bc280f4a08702452c823b41fb36bb34007eecb",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0211_of0256.done",
+        "rows": 43351
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0212_of0256.parquet",
+        "sha256": "9ea0ea9f37f76c2350c441ddfbb9e7f770f140f8dee2985a1cae1a532f4d0081",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0212_of0256.done",
+        "rows": 42752
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0213_of0256.parquet",
+        "sha256": "a0ad25508752cf37673653e316f5cb71fe4d8b2b42042785cf269412e9b93b62",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0213_of0256.done",
+        "rows": 42707
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0214_of0256.parquet",
+        "sha256": "892098afa168ab688560cd41c3cd68ce0a052bd3fc4ec459ce518f7db6b3d47f",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0214_of0256.done",
+        "rows": 42639
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0215_of0256.parquet",
+        "sha256": "f7b664b5ab53ac7dc6e25b2f4feb3cc54713457f50bd77cce139eac0f4f450d8",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0215_of0256.done",
+        "rows": 42909
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0216_of0256.parquet",
+        "sha256": "f79cd5487502cbb8d1a9f6a7155415f22da620cfceae7e41bfff04be4de41795",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0216_of0256.done",
+        "rows": 42885
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0217_of0256.parquet",
+        "sha256": "b7be5c2386fc54ef99fdeec0d2360e2ce2b188107f22fa78d17af400565fd197",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0217_of0256.done",
+        "rows": 43085
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0218_of0256.parquet",
+        "sha256": "44af1524348f1acd01b18684ab4a0c6f007d0886f66cc2b32e1bed26e8421b86",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0218_of0256.done",
+        "rows": 42996
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0219_of0256.parquet",
+        "sha256": "ff5b7cb6210a1717509bacc705b192557a39cbfa2f722b7d800e9eda7149c32e",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0219_of0256.done",
+        "rows": 42878
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0220_of0256.parquet",
+        "sha256": "a2dcaea40ddafa31e8e6bffa27bf95a5009591940beccb4fd4e83e92a43b6ec6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0220_of0256.done",
+        "rows": 43167
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0221_of0256.parquet",
+        "sha256": "3c946f349594f6515c2763c55d2409940816f1b9804a023dbc9b63012cf3e34d",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0221_of0256.done",
+        "rows": 43205
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0222_of0256.parquet",
+        "sha256": "56f3ab772369c264f3d8f5332845d62f99c70170249c34e3f1f063bdc07adaf3",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0222_of0256.done",
+        "rows": 42999
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0223_of0256.parquet",
+        "sha256": "ea8d113b11cd7c60904ee965fc6ee9973181c793655f2512756ac2d2d0b0d4ad",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0223_of0256.done",
+        "rows": 43231
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0224_of0256.parquet",
+        "sha256": "995d42fbb66a4c180024b18d33a7ec0650df9ac559f8b5b8609755af25d13683",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0224_of0256.done",
+        "rows": 42900
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0225_of0256.parquet",
+        "sha256": "edad258f869d91c10e11b16a6ecc0d158a3dce6cbd0a52b33d435ce3a51003f9",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0225_of0256.done",
+        "rows": 43331
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0226_of0256.parquet",
+        "sha256": "0790c48fb394fb10d51c9dd5cfaa9834cc569409e4a80d4725cc16883f7ab79a",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0226_of0256.done",
+        "rows": 42934
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0227_of0256.parquet",
+        "sha256": "22644d2764860fa4727170cef41aaf820436fad78cb49a64215bdde9dac6a419",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0227_of0256.done",
+        "rows": 42825
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0228_of0256.parquet",
+        "sha256": "a7940b7bbc597c9f3f56e13a527c98d4499ff7d72f3365a6eb7b8b5c3415090d",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0228_of0256.done",
+        "rows": 42858
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0229_of0256.parquet",
+        "sha256": "46d464d70246a32702ca26ceb2619fae5012539b2fe1f54d52ceb3f0d6e478f2",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0229_of0256.done",
+        "rows": 42949
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0230_of0256.parquet",
+        "sha256": "0ae29d5fc71914e3487f5dd48611c81ad1b553b1187d6ab052e29e3bde1119f1",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0230_of0256.done",
+        "rows": 43056
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0231_of0256.parquet",
+        "sha256": "051755bdd740e229c93ed903ffb11e3d7d702d065aef7dda2dc494ef888a66a8",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0231_of0256.done",
+        "rows": 43022
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0232_of0256.parquet",
+        "sha256": "224b46920c263e98da948d854604b8ea085022c5d8ea4ae1d9a3d458d85169ee",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0232_of0256.done",
+        "rows": 43418
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0233_of0256.parquet",
+        "sha256": "81a92a4fc5ff53288674bd5c580899155a3f8dafdde69b53902c95143ae049ba",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0233_of0256.done",
+        "rows": 42811
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0234_of0256.parquet",
+        "sha256": "5fb849cf64cf009b9fc22d25a29229d5af53b8b75b9ba89786ad8a0f953a0546",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0234_of0256.done",
+        "rows": 43274
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0235_of0256.parquet",
+        "sha256": "195b23a8b4a2e5e1f478c20d8fb7069a06b9ac68d96ef4577ea9d0d56a8b39b8",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0235_of0256.done",
+        "rows": 43154
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0236_of0256.parquet",
+        "sha256": "d43c1a09ae5e5fbc339ec34bfc1478dca39eab1e438b70644d5d2f4b960b802c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0236_of0256.done",
+        "rows": 42867
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0237_of0256.parquet",
+        "sha256": "ba4df1deabb89bc2bb1efa1577ed5fedcac5909925eda933608fdc95f724a407",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0237_of0256.done",
+        "rows": 42847
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0238_of0256.parquet",
+        "sha256": "025d7c025652dbab02082d8b76a830818cc9df873a81fd353468c5c645dfea6d",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0238_of0256.done",
+        "rows": 42840
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0239_of0256.parquet",
+        "sha256": "3d64536639b394328a94714249b3602959394b44c5cc7cc70974df60074848e1",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0239_of0256.done",
+        "rows": 43013
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0240_of0256.parquet",
+        "sha256": "c8672bcb8949ae0583ef70f71a69357b42debafac8e9d96e9d5d607de5cbde09",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0240_of0256.done",
+        "rows": 43073
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0241_of0256.parquet",
+        "sha256": "515dab313c22212a109f805db91151a15d2cb2fb615dc8b1672a4a7ca1e5d9a0",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0241_of0256.done",
+        "rows": 43092
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0242_of0256.parquet",
+        "sha256": "e93042b2138647a43eb8e2739a56e1da1899ff403987d0abadec13b4eb18c573",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0242_of0256.done",
+        "rows": 43092
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0243_of0256.parquet",
+        "sha256": "53054d65166905a1073c8ef8d32b95ba96d51b488019c26760bf4e58245c92e6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0243_of0256.done",
+        "rows": 43219
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0244_of0256.parquet",
+        "sha256": "fd7eec4dc346d80014ac4df40df223dadac9494f1121d733e4256c0e03b43d79",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0244_of0256.done",
+        "rows": 43299
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0245_of0256.parquet",
+        "sha256": "5dac48b6aa314e332bd78225265d8da5f3bb8c546ff322e4c02e7df200f8d2a6",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0245_of0256.done",
+        "rows": 42850
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0246_of0256.parquet",
+        "sha256": "8c25e6f41c424ff1ae1166956a5c291693738ed399a24d8aad7e68511d2804eb",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0246_of0256.done",
+        "rows": 42751
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0247_of0256.parquet",
+        "sha256": "c65c8b9fcf1f0bdcfde457d0e9ef246a395dce574c4f0e6053e3c72183b54c43",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0247_of0256.done",
+        "rows": 43213
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0248_of0256.parquet",
+        "sha256": "3dff09e4b595f824de92ca5b424217a06ae2b7cb0b2b18e8244f4264b3d63dc5",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0248_of0256.done",
+        "rows": 42643
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0249_of0256.parquet",
+        "sha256": "f55f7caf4e73a7aedea5e885506dc4a66ee5f6c327856736358a7d14919cf99c",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0249_of0256.done",
+        "rows": 42883
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0250_of0256.parquet",
+        "sha256": "1a23a827e1340bc60da2b95aa715a75b26198c54e04143d9c73bb8f21b60a9ca",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0250_of0256.done",
+        "rows": 42806
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0251_of0256.parquet",
+        "sha256": "1696a53c82dee290249d91e73659e923ae8b69d733be2bf5f7172768926a0318",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0251_of0256.done",
+        "rows": 43303
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0252_of0256.parquet",
+        "sha256": "5723fe1566d3b960299dc1e222a3181633a8a89ba08e16c051b9e56a6f3e1feb",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0252_of0256.done",
+        "rows": 43150
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0253_of0256.parquet",
+        "sha256": "270bea9505074a984a547d9f9b93435d940b627cffba684422707fdb2fa3363b",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0253_of0256.done",
+        "rows": 42759
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0254_of0256.parquet",
+        "sha256": "c1f28e5d4e8a74ceeb2a8913cc337404d753474a1bb48469be9133e55f6857fd",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0254_of0256.done",
+        "rows": 43042
+      },
+      {
+        "path": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0255_of0256.parquet",
+        "sha256": "dc1e73764c529cd51eef4932c99b81c60afbe5fb650c47a1c0dcbdf0261402aa",
+        "sha256_source": "/home/dashii/orcd/scratch/feng/model_v2/j3_genome_v1/j3_shard0255_of0256.done",
+        "rows": 42803
+      }
+    ]
+  },
+  "generated_artifacts": {
+    "conference/model_v2/impact/isef7/m7/m7_join.py": "14036c79aabbc885dcb8bd0cc3e559e915b785f3a4b8142b479fdeb330216c3c",
+    "conference/model_v2/impact/isef7/m7/m7_gene_expression_summary.tsv": "2cd6e6b0e6e1d544443462395b124de7fec2dabc6491b5db727c713bc016b23b",
+    "conference/model_v2/impact/isef7/m7/m7_per_aso_gene_list.tsv": "adc08c6a0bba2b1aa3464d63a096c9d5a78cba8fd7b876252a373c3ca8a33972",
+    "conference/model_v2/impact/isef7/m7/M7_RESULTS.md": "1ae6e0e8375e2932a85ba9b3cd0e782101be082f2e5dffa3d5674865f4e4a1d7",
+    "conference/model_v2/impact/isef7/m7/M7_BLOCKED.md": "0ecf61652e26c6f47c6e2e7e0505bbbfc7da93ddf587978cf1493b89c1fe8ed8"
+  },
+  "parameters": {
+    "asos": [
+      "F18",
+      "F14",
+      "F10"
+    ],
+    "energy_filter_folds": [
+      1,
+      10
+    ],
+    "tpm_thresholds": [
+      1,
+      5
+    ],
+    "cns_columns": [
+      "Brain_Amygdala",
+      "Brain_Anterior_cingulate_cortex_BA24",
+      "Brain_Caudate_basal_ganglia",
+      "Brain_Cerebellar_Hemisphere",
+      "Brain_Cerebellum",
+      "Brain_Cortex",
+      "Brain_Frontal_Cortex_BA9",
+      "Brain_Hippocampus",
+      "Brain_Hypothalamus",
+      "Brain_Nucleus_accumbens_basal_ganglia",
+      "Brain_Putamen_basal_ganglia",
+      "Brain_Spinal_cord_cervical_c-1",
+      "Brain_Substantia_nigra"
+    ],
+    "non_cns_rule": "any remaining GTEx tissue column",
+    "gene_deduplication": "fold, ASO, Ensembl base gene ID; retain site count",
+    "seeds": null
+  },
+  "releases": {
+    "j3": "GRCh38 / GENCODE v50",
+    "gtex": "Adult GTEx v10 RNA-SeQC v2.4.2; GENCODE v39 per repository plan (not encoded in GCT header)"
+  },
+  "qc": {
+    "input_j3_rows": 11002701,
+    "qualifying_site_gene_rows": {
+      "F18_1x": 2,
+      "F18_10x": 2,
+      "F14_1x": 19,
+      "F14_10x": 433,
+      "F10_1x": 3291,
+      "F10_10x": 23226
+    },
+    "gtex": {
+      "gct_version": "#1.2",
+      "dimensions": "59033\t68",
+      "rows": 59033,
+      "tissues": 68,
+      "base_id_collisions": 0
+    },
+    "viable_variant_counts": {
+      "F18_1x": 4,
+      "F18_10x": 29,
+      "F14_1x": 1,
+      "F14_10x": 64,
+      "F10_1x": 1,
+      "F10_10x": 22
+    }
+  },
+  "interpretation_fence": "gene expression != isoform expression != site presence != drug exposure != off-target activity != toxicity",
+  "safety_claim": "No claim that F10 is safer or riskier.",
+  "notes": [
+    "J3 SHA-256 values are marker-declared values under the passing 256-shard gate; 91 GB were not rehashed because the slice limit is 10 GB.",
+    "Missing expression is null/unmatched, never zero.",
+    "POLR2H effect evidence is literature-only."
+  ],
+  "software": {
+    "python": "3.11.16",
+    "pyarrow": "23.0.1"
+  }
+}

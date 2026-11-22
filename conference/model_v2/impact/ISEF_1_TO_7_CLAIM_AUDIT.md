@@ -14,7 +14,7 @@ Date: 2026-11-21. Scope: repository sources only. Literature statements lacking 
 | Accessibility is irrelevant | **UNSUPPORTED** | H2b is inconclusive: +0.076 ΔSpearman, CI [−0.103,+0.242], with only 88/256 placement edit distances reproduced. |
 | Exon context improves energy-only prediction | **NOT SUPPORTED in H2** | On 724 responder events/63 ASOs, six cheap exon-context features added +0.0007 AUROC, CI about [−0.012,+0.013]. This does not exclude other contexts or a tested-denominator task. |
 | Dinucleotide null demonstrates zero FPR | **UNSUPPORTED** | It supplies empirical pipeline percentiles only. No verified experimental negatives or tested universe exists. |
-| GTEx expression establishes toxicity risk | **UNSUPPORTED** | Expression is neither exposure nor splice response nor toxicity. Current Item 3 expression is unavailable. |
+| GTEx expression establishes toxicity risk | **UNSUPPORTED** | M7 joined GTEx v10 to J3 site genes descriptively, but expression is neither exposure nor splice response nor toxicity; no safety claim follows. |
 | J2–J11 constitute a discovery | **UNSUPPORTED** | They are reusable infrastructure and descriptive proxies without a supervised endpoint or prospective validation. |
 | F10 is the superior precision candidate | **HYPOTHESIS; presently disfavored by match-abundance proxies** | Test experimental outcome and chemistry under a frozen design; do not select it from current predictions. |
 
@@ -28,7 +28,7 @@ Date: 2026-11-21. Scope: repository sources only. Literature statements lacking 
 | M4 | ISS-N1 regulatory mechanism broadly established | Completed conceptual schematic, Terra **ADVANCE** | No new contact mechanism demonstrated | Complete conceptual schematic | More primary sources; TSL3 remains unverified |
 | M5 | Mismatch position/count and chemistry matter in ASO design literature | Completed fixed-register and re-optimized RNA:RNA proxy comparisons | Fixed-register F10/F18 ratio is model-only and normalization-sensitive; re-optimized result is not robust | Done—exploratory proxy | Indel/MOE outcome data and exhaustive prior-art audit |
 | M6 | Sequence-preserving nulls are standard methodology | Seeded dinucleotide-shuffle results | Dataset-specific calibration only | Yes | Experimental negative universe |
-| M7 | Tissue expression annotation is standard | J5/J7/J10 annotation machinery; no current expression join | No new biological claim | Blocked | Adult GTEx v10 matrix plus per-site versioned gene-ID tables; later exposure data |
+| M7 | Tissue expression annotation is standard | GTEx v10 joined to J3 site genes | Descriptive tissue context only; no new biological or safety claim | Done—descriptive | Exposure, isoform membership, splice response, activity, and toxicity data |
 
 ## Prior art boundaries
 

@@ -1,0 +1,7 @@
+threshold_fold	aso_id	unique_site_genes	matched_to_gtex	unmatched_to_gtex	cns_tpm_ge_1	cns_tpm_ge_5	any_non_cns_tpm_ge_1	any_non_cns_tpm_ge_5	cns_tpm_ge_1_fraction_of_matched	cns_tpm_ge_5_fraction_of_matched	background_definition	background_matched_genes	background_cns_tpm_ge_1	background_cns_tpm_ge_5	background_cns_tpm_ge_1_fraction	background_cns_tpm_ge_5_fraction
+1	F18	2	2	0	2	1	2	2	1.000000	0.500000	union of GTEx-matched qualifying genes across F18/F14/F10 at 1x	2279	1323	993	0.580518	0.435717
+1	F14	19	16	3	9	4	14	7	0.562500	0.250000	union of GTEx-matched qualifying genes across F18/F14/F10 at 1x	2279	1323	993	0.580518	0.435717
+1	F10	2781	2279	502	1323	993	1805	1382	0.580518	0.435717	union of GTEx-matched qualifying genes across F18/F14/F10 at 1x	2279	1323	993	0.580518	0.435717
+10	F18	2	2	0	2	1	2	2	1.000000	0.500000	union of GTEx-matched qualifying genes across F18/F14/F10 at 10x	9805	5978	4493	0.609689	0.458236
+10	F14	421	352	69	217	155	286	215	0.616477	0.440341	union of GTEx-matched qualifying genes across F18/F14/F10 at 10x	9805	5978	4493	0.609689	0.458236
+10	F10	12520	9805	2715	5978	4493	8006	6332	0.609689	0.458236	union of GTEx-matched qualifying genes across F18/F14/F10 at 10x	9805	5978	4493	0.609689	0.458236

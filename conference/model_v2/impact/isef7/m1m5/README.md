@@ -4,6 +4,12 @@ State: **EXPLORATORY**. All energies are unmodified RNA:RNA nearest-neighbor
 proxies, not calibrated MOE measurements, efficacy estimates, genomic
 off-target measurements, or safety claims.
 
+**Validation note (2026-11-22):** the salt-grid and mismatch-ratio
+interpretations are superseded by [`../SALT_PARAMETER_AUDIT.md`](../SALT_PARAMETER_AUDIT.md)
+and [`../M1_M5_ADVERSARIAL_VALIDATION.md`](../M1_M5_ADVERSARIAL_VALIDATION.md).
+RNAduplex accepted `--salt` but produced salt-invariant numbers, and the F10/F18
+relative mismatch ratio is primarily a perfect-match/length normalization effect.
+
 ## Decision-rule timing and question
 
 The threshold rule was written during the same work session as the computation.
@@ -65,8 +71,7 @@ cluster robustness check.
 
 For all positions, the requested fixed-register ratio is 2.0999, row-bootstrap 95% CI
 [1.1936, 2.2625], and position-cluster CI [1.0770, 2.2977]. Its exploratory
-threshold outcome is `SUPPORTED`, and the F10 disproportion result **does
-survive** the same position-cluster robustness check. This is evidence only
+threshold outcome is `SUPPORTED`, and the F10 disproportion result **survives only as a normalized-ratio effect in this model; per `M1_M5_ADVERSARIAL_VALIDATION.md` it is a normalization (denominator) artifact; absolute ratio <1; not a mismatch-discrimination result**. This is evidence only
 within the explicit fixed-register unmodified-RNA model; it is not biological
 selectivity, efficacy, or a confirmatory finding.
 
@@ -81,8 +86,9 @@ The terminal-geometry sensitivity analysis excludes both terminal positions
 from F10 and F18 (internal-only single edits: F10 24, F18 48) and repeats the
 same ratio and position-cluster bootstrap. The internal-only fixed-register
 ratio is 2.0544, with row-bootstrap 95% CI [1.8984, 2.2887] and position-cluster
-CI [1.5598, 2.4455]. Therefore the fixed-register F10 disproportion **survives
-the internal-only sensitivity split**; this remains an exploratory model-only
+CI [1.5598, 2.4455]. Therefore the fixed-register F10 ratio remains above 1 only
+after normalization; per `M1_M5_ADVERSARIAL_VALIDATION.md` it is a denominator
+artifact with absolute ratio <1, not a mismatch-discrimination result; this remains an exploratory model-only
 result, with the same biological limitations stated above.
 
 The position/count analysis is repeated for both scoring methods and for
