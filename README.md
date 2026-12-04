@@ -1,3 +1,7 @@
+> **START HERE (current state, 2026-12-03):** read [`feng/HANDOFF.md`](feng/HANDOFF.md) first (top blocks = live state).
+> Latest research record: [`feng/research_records/2026-11-29_wang_closure_and_discovery_search/README.md`](feng/research_records/2026-11-29_wang_closure_and_discovery_search/README.md).
+> Honest status: **no original biological discovery yet**. Wang SHAPE comparison closed as a limited methods sanity check; the public-data discovery search's top directions (D1, D4) failed their gates. Nothing below should be read as validation.
+
 # Uniform raw-read reanalysis
 
 The headline prospective artifact is the generative splice-switching design engine
