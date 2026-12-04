@@ -11,14 +11,49 @@ Entry point for anyone (Claude or Codex) picking up the `feng/` arm. The old
 > `feng/HANDOFF_ARCHIVE.md`. This file = LIVE state + evergreen orientation only.
 
 ---
+## ■ WANG SHAPE STUDY — CLOSED — LIMITED INTERNAL METHODS SANITY CHECK (2026-11-29)
+REPRODUCTION: exact reproduction BLOCKED (results.json unrecoverable; Dataset S1 not downloadable without circumventing PMC/PNAS challenges; extraction script lost) — see archive REPRODUCTION_STATUS_2026-11-29.md. Unblock = user browser-downloads sd01 (sha 9998e5a2…), then unchanged run.py. No further RNAfold sweeps/structure optimization/ISS-N1 mechanism work without new independent experimental evidence.
+ARCHIVE (outside repo, mode 700, never `git add`): /home/dashii/orcd/pool/smt-isef-data/wang_shape_study_2026-11-29/ — README.md, MANIFEST.sha256,
+CORRECTIONS_ADDENDUM_2026-11-29.md (6 corrections + record status), original_recovered/{FREEZE.md,run.py,provenance.json,two reports}. Scratchpad was WIPED ~11:36 by cleanup:
+FREEZE/run.py/provenance recovered byte-exact (hashes match); the 2 reports are length-matched only; **results.json (f84af0d3…fe3d372f) and dmso_profile.tsv LOST**; Dataset S1 not archived (PMC bot challenge, not circumvented).
+EXPERIMENT: Wang, Schultz, Johnson PNAS 2018;115:E4604, Dataset S1 DMSO channel, in-cell NAI SHAPE-MaP of an OVEREXPRESSED CMV pCI-SMN2 minigene (Addgene 72287, ~6.8 kb, 293T) — not native transcript. One experiment, no biological replicates (SD col = ~2% within-run, not replicate SD).
+UNIVERSES: CORE = amplicon 24–253 (n=230, primer footprints 1–23/254–276 removed; our decision, frozen before any correlation); sensitivity ALL = 4–274 (n=271). Primer masking is the single biggest lever (CORE→ALL: plfold ρ −0.07, A276 local flips negative).
+MODEL: ViennaRNA 2.7.2, Turner 2004, 37 °C, dangles 2; RNAplfold u=1 W/L 80/40,120/60,200/100; RNAfold PF global; max_bp_span 150 (C798 only); contexts C798 (primary), A276, C1798 (really 1598 nt; label slip). Spearman, 18-nt block bootstrap (13 blocks), seed 20261129, no p-values.
+RESULTS (C798/CORE/FULL): ρ +0.10…+0.15 all models; W120/60 +0.147 [+0.012,+0.271] and W200/100 +0.132 [+0.001,+0.250] EXCLUDE 0 (W200 by 0.0014); W80, global, span150 include 0. Local≈global (Δρ within ±0.03). Insensitive to context/span. ISS-N1 ρ −0.31…−0.47 (n=15), TSL2 +0.6…+0.7 (n=19): descriptive, no CI.
+CORRECTIONS (addendum): 10/19 negatives (not 7/19); CORE min −0.062 (not −0.114); ISS-N1 inversion descriptive; span150 forbids ALL pairs >150 nt, NOT ISTL1-specific, so no ISTL1 causal claim; ISS-N1 not a priority follow-up; CI wording fixed (two CIs exclude 0 — weak, not significance).
+WHO: execution+report = claude-opus-5 (single worker); separate review = claude-opus-4-8 (read-only, no re-fold; "Yes, with edits"); addendum+HANDOFF = Sonnet 5.5 orchestrator, unreviewed. No Codex. Nobody recomputed the numbers.
+LIMITS: one dataset; context mis-specified (798/1598-nt naked fold vs 6.8 kb in-cell); P(unpaired)≠2′-OH flexibility; normalization unreproducible from S1; TSL3/TSL1/ISTL2/GC-core boundaries figure-only/repo-defined; SI appendix + S1 legend unread.
+REPRODUCE (not run; needs authorization): see archive README.md steps 1–5; `python -I run.py` in dir with FREEZE.md+run.py, inputs rebuilt; expect results.json sha f84af0d3….
+VERDICT: limited, non-circular internal sanity check of predicted nucleotide accessibility vs one published in-cell SHAPE profile; local and global similarly weak. Does NOT validate ASO efficacy, show F10 superiority, identify an ISTL1 mechanism, or establish novelty. Not a principal ISEF finding. STOP: no more RNAfold sweeps / J-series feature engineering.
+RESEARCH DECISION:
+- Completed infrastructure: J2/J3/J6/J7/J9/J10/M7 pipelines + pinned 798-nt construct + proxy gate machinery + this frozen-protocol SHAPE harness (all reproducible methods, none validated against efficacy).
+- Completed negative/descriptive: F10 binds weaker than F18; ~2.1× mismatch advantage = normalization artifact; F10 many more genomic matches; RNAduplex --salt no-op; M2 PSI regression blocked; M7 descriptive; proxy-validation data-adequacy gate FAIL/STOP (2026-11-28); Wang SHAPE = weak ρ≈0.1–0.15, regionally inverted at ISS-N1 (descriptive).
+- Unsupported biologically: any ASO ranking/efficacy claim; F10 superiority; ISTL1/TSL3 mechanism at ISS-N1; proxy usefulness for efficacy.
+- Missing evidence for a publishable result: (a) a one-chemistry, one-target set of >=15 independent ASO variants with measured PSI/inclusion (gate threshold), ideally with replicates; (b) replicated in-cell/in vitro structure probing of the SAME construct with and without ASO (or lab-owned SHAPE/DMS) for >=2 independent datasets; (c) orthogonal protein-occupancy data if mechanism is claimed. Singh-lab/unpublished data stay sealed absent user authorization. No new campaign selected.
+
+---
+## ■ DISCOVERY SEARCH + D1/D4 (2026-11-29 → 12-03) — NO DIRECTION SURVIVES; STATE = DECISION PENDING
+Full record: feng/research_records/2026-11-29_wang_closure_and_discovery_search/ (README.md is the index; pushed so anyone can clone).
+SEARCH: 3 Opus-5 scouts (ASO data / splicing MPRA+structure+RBP / orthogonal) -> Opus-5 synthesis (D1–D8) -> 3 Opus-4.8 adversarial reviews (D1 survives only if modified; D3 error-budget headline killed (2 confounded labs); D2 killed (Holm 2024 NAR, OpenSplice Fig3, baseline-PSI scaling law)).
+GATES (user GO 11-29; Claude runs stopped at user request to save usage; Codex gpt-5.6-sol low ran instead — single-model, unchecked):
+- D1 (KATMAP cis-validation x OpenSplice): FAIL 0/5 factors, 0/5 exons, 0/7 SRE regions, 0/8 reporters inside OpenSplice's 608 assayed exons. D1 as framed STOPS.
+- D4 (Recinos 2024 SpliceRUSH dCas13d vs ASO): REJECTED. 1,625 guides/814 unique starts/4 transductions; patent = 84 ASOs at 51 start coords, 1 locus ("115 positions" refuted); modality vs chemistry/delivery/context unidentifiable; Recinos+POLR3A 2026 already did the translation.
+- D2, D3: killed/demoted by reviews. Nothing else reviewed (D5-D8 unreviewed).
+STRONGEST SURVIVOR: none as a discovery. Salvage = honest audits only (e.g. SpliceRUSH-vs-historical-SMN2-ASO ranking benchmark, one locus). Structural conclusion: public data with many independent perturbations exist only for splicing reporters; oligo/structure questions lack independent experiments -> a discovery likely needs NEW measurements (collaboration/wet lab).
+USER CAVEATS: "~200 ASOs" only for eSkip-Finder corpus; structure NOT answered negatively in general (Wang = one limited comparison).
+NEXT (needs user): stop computational search and treat the evidence gap as the finding, OR authorize a different route. No new campaign started. No workers running.
+
+---
 ## ▶ RESUME ON "hi" (2026-11-22) — read this first
 If the user just says "hi"/"hey": reply in 3 lines max, no questions, then act on the default below.
-STATE: ISEF 1-7 + scientific validation pass CLOSED (terra ADVANCE). Nothing running; no monitors/crons.
+STATE: ISEF 1-7 + scientific validation pass CLOSED (terra ADVANCE). Wang SHAPE study CLOSED 2026-11-29 (see ■ block above). Nothing running; no monitors/crons.
 Last push = 35bbb24 (user-authorized, 2026-11-22; pushed to origin/model-v2-explore). Working tree CLEAN except untracked
 ops/logs/ (user: logs NOT ok to push; never commit them). Still exclude: docs/superpowers/ stray files unless asked, __pycache__, gitignored GTEx data.
 VERDICT: no discovery. F10 "disproportion" = perfect-match-dG normalization artifact; RNAduplex --salt no-op;
 2/421/12,532 off-target counts = combinatorics; reproducible methods/negative-results audit only.
-PENDING USER DECISION (offer once, then wait): "go" = reduced-scope proxy-validation study (RNA:RNA ViennaRNA proxy
+2026-11-28: user said GO -> Codex sol-low ran DATA-ADEQUACY GATE -> **FAIL/STOP** (no one-target >=15-variant set; Banerjee 38 hybrids = 38 different targets; You 2006 max 4/target). Report: conference/model_v2/impact/isef7/validation/proxy_study/GATE_REPORT.md (untracked, unreviewed, not pushed). No scoring run. Per pre-reg: publish negative audit only. Adversarial review of gate report + push still pending user say.
+2026-11-28 audits (scratchpad run_P1/P23/P4_report.md, audit_A/B/C_report.md; read-only Codex sol-low): Scharner supp verified (EuropePMC supplementaryFiles; 22 targets w/ PSI, 86 negatives binary only, 17=ASO2 count, 12 shared, features only for 50-site S2 subset) -> NOT enough for a new classifier-grade finding. Exon-3 G/H/I arithmetic IS traceable (wetlab/README.md:70-73, outputs/positional.tsv). Gate FAIL stands (design-unsuitable); original gate run never actually read tables; 10 edits to GATE_REPORT.md proposed, NOT applied. Structure: sign-flip = ISS-N1 span artifact, no raw output committed; Wang 2018 Dataset S1 (77.6KB xlsx) is the only candidate machine-readable SHAPE, NOT yet inspected. Pending user pick of ONE next task.
+(superseded) PENDING USER DECISION: "go" = reduced-scope proxy-validation study (RNA:RNA ViennaRNA proxy
 vs published modified-ASO thermodynamics; criteria in impact/isef7/SCIENTIFIC_GO_NO_GO.md + validation/PROXY_BENCHMARK_FEASIBILITY.md).
 Push recipe if asked again: `git add -A -- . ':!conference/model_v2/ops/logs'`, commit (trailer Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>), `git push`, NO force.
 HARD GATES (never without user approval): push/history rewrite, Singh-lab/unpublished data, excluded exon-7 workbook,

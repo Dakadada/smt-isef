@@ -1,0 +1,36 @@
+{
+ "contexts": {
+  "C798": {
+   "ref": [
+    31799,
+    32596
+   ],
+   "len": 798,
+   "sha256_rna": "dfa6edaaf442550dcfd0d55faea224c4ec6df523fae9e49ed16ad023670e2708"
+  },
+  "A276": {
+   "ref": [
+    31891,
+    32166
+   ],
+   "len": 276,
+   "sha256_rna": "a2fe58eea12a06eb53f7fe660edd9c72a2cd898c1e9af4b68587e491b1a266f1"
+  },
+  "C1798": {
+   "ref": [
+    30999,
+    32596
+   ],
+   "len": 1598,
+   "sha256_rna": "726c50ec33f423b69a061a03c9b408eebc28cb454fd27dd68b7bc4851e98fea6"
+  }
+ },
+ "mfe": {
+  "rnafold_global|C798": -172.0,
+  "rnafold_span150|C798": -147.3000030517578,
+  "rnafold_global|A276": -59.79999923706055,
+  "rnafold_global|C1798": -445.79998779296875
+ },
+ "vienna": "2.7.2",
+ "temperature": 37.0
+}

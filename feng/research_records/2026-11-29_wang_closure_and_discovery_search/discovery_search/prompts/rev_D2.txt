@@ -1,0 +1,1 @@
+ASSIGNED DIRECTION: D2 (what determines exon mutational fragility; splice-site strength vs mutational robustness; OpenSplice and Glidden-type data). Work dir: /home/dashii/orcd/pool/smt-isef-data/discovery_search_2026-11-29/work_RD2.

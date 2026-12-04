@@ -1,0 +1,1 @@
+ASSIGNED DIRECTION: D1 (cis-trans concordance: do published position-dependent RBP splicing maps, e.g. KATMAP, predict OpenSplice/COMPASS saturation-mutagenesis effects at the same positions). Work dir: /home/dashii/orcd/pool/smt-isef-data/discovery_search_2026-11-29/work_RD1.
